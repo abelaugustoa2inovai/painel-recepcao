@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-11-29T14:47:09.473Z",
+  "updatedAt": "2026-11-29T22:22:41.030Z",
   "count": 25,
   "items": [
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Filha relembra notícia da morte de jornalista na queda do voo da Chapecoense há 10 anos: 'Completamente em choque'",
+      "summary": "Reportagem especial relembra vítimas de Rio Preto na tragédia da Chapecoense Há dez anos, a notícia da queda do avião que transportava a delegação da Chapecoense para a…",
+      "image": "https://s2-g1.glbimg.com/xl1nfrPvrW7k5GlZkcS0gnRA7TE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/N/h6WPPBRzKSEbOTGnBSJQ/sjp-10-anos-chape-211026.transfer-frame-13162.jpeg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/11/29/filha-relembra-noticia-da-morte-de-jornalista-na-queda-do-voo-da-chapecoense-ha-10-anos-completamente-em-choque.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1795965821000
+    },
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
@@ -43,214 +53,204 @@
       "published": 1795948200000
     },
     {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro",
-      "summary": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro Reprodução / TV TEM Agricultores de Guaraçaí (SP), maior polo produtor de abacaxi do estado,…",
-      "image": "https://s2-g1.glbimg.com/VW8aUg1gL-MzU6JHPrD4nb4OrFQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/z/TVR8pSRvKSYUoMYsiNbQ/abacaxi-colheita-091126.consolidated.01-video-mixdown-21-frame-29212.jpeg",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/produtores-de-abacaxi-do-noroeste-paulista-reclamam-de-baixa-margem-de-lucro.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1795948200000
+      "category": "mercado",
+      "categoryLabel": "Mercado",
+      "title": "Valor Investimentos anuncia aquisição da Ville Capital e chega a R$ 20 bi sob gestão",
+      "summary": "Na imagem, assessores da Valor Investimentos participam de evento da XP. \" data-image-caption=\" Na imagem, assessores da Valor Investimentos participam de evento da XP.…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/11/Valor-Investimentos.webp?fit=300%2C243&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/advisor/valor-investimentos-anuncia-aquisicao-da-ville-capital-e-chega-a-r-20-bi-sob-gestao/",
+      "source": "InfoMoney",
+      "published": 1795990500000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Lotofácil hoje, concurso 3841: confira o resultado sorteado neste domingo (29)",
-      "summary": "(Foto: Marcelo Camargo/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/11/11-09-2020_loteria-4.webp?fit=1024%2C768&quality=70&stri…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/11/11-09-2020_loteria-4.webp?fit=300%2C225&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3841-confira-o-resultado-sorteado-neste-domingo-29/",
+      "title": "Milton Leite passa mal na prisão, é hospitalizado e retorna ao presídio",
+      "summary": "O ex-presidente da Câmara Municipal de São Paulo, Milton Leite (União Brasil). (Foto: Richard Lourenço/ Câmara SP) \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/04/miltonleite.webp?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/politica/milton-leite-passa-mal-na-prisao-e-hospitalizado-e-retorna-ao-presidio/",
       "source": "InfoMoney",
-      "published": 1795963460000
+      "published": 1795989600000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Mega-Sena hoje, concurso 3092: confira o resultado sorteado neste domingo (29)",
-      "summary": "Loteria, Mega-Sena \" data-image-caption=\" (InfoMoney/Giovanna Sutto) \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2024/09/Image-6-e1725979055362.jpg?fit=300%2C225&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3092-confira-o-resultado-sorteado-neste-domingo-29/",
+      "title": "Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula",
+      "summary": "Segundo ele, a prática contraria o princípio republicano da separação dos Poderes The post Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2019/06/luiz-edson-fachin-4.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/",
       "source": "InfoMoney",
-      "published": 1795963236000
+      "published": 1795989300000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Padilha sobre seguir no Ministério da Saúde: ‘Quem decide é o presidente’",
-      "summary": "Ministro da Saúde, Alexandre Padilha (Foto: José Cruz/Agência Brasil) \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/10/0d9a5133_f52aeb.webp?fit=300%2C179&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/politica/padilha-sobre-seguir-no-ministerio-da-saude-quem-decide-e-o-presidente/",
+      "title": "Espanha: com mais de 90% dos votos apurados, direita tem maioria absoluta no país",
+      "summary": "O primeiro-ministro da Espanha e candidato socialista, Pedro Sánchez; o líder do oposicionista Partido Popular (PP), Alberto Núñez Feijóo; a líder da aliança de esquerda…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-26T204111Z_2099076319_RC2WVOA2OVXA_RTRMADP_3_SPAIN-ELECTION-DEBATE.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mundo/espanha-eleicoes-direita-conquista-maioria-no-pais-e-encerra-era-sanchez/",
       "source": "InfoMoney",
-      "published": 1795963200000
+      "published": 1795988700000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Valdemar disse que Bolsonaro “está ciente e deu aval” a encontro com Lula",
-      "summary": "Presidente do PL, Valdemar Costa Neto, e o ex-presidente Jair Bolsonaro Foto: PL \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/09/O4M4EMR2A5JL5P63ZGYUKYTQUM.jpg?fit=300%2C169&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/politica/valdemar-disse-que-bolsonaro-esta-ciente-e-deu-aval-para-encontro-com-lula/",
+      "title": "Mercado pode dar a Lula o “direito da dúvida”, diz Rogério Xavier, da SPX",
+      "summary": "Para o gestor, a escolha de Trabuco e a força do governo no Congresso podem trazer alívio ao câmbio, aos juros e à inflação antes de um ajuste fiscal The post Mercado…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2019/08/rogerio-xavier-spx-1.jpeg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/onde-investir/mercado-pode-dar-a-lula-o-direito-da-duvida-diz-rogerio-xavier-da-spx/",
       "source": "InfoMoney",
-      "published": 1795963055000
-    },
-    {
-      "category": "mercado",
-      "categoryLabel": "Mercado",
-      "title": "Palmeiras é recebido com festa na madrugada e desfila com a taça da Libertadores",
-      "summary": "REUTERS/Tuane Fernandes \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/Palmeiras-Tetra-Libertadores-Reuters.jpg?fit=1280%2C862&quality=70&stri…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Palmeiras-Tetra-Libertadores-Reuters.jpg?fit=300%2C202&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/esportes/palmeiras-e-recebido-com-festa-na-madrugada-e-desfila-com-a-taca-da-libertadores/",
-      "source": "InfoMoney",
-      "published": 1795962300000
+      "published": 1795987800000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Veja fotos da partida entre Everton e Liverpool pelo Campeonato Inglês",
-      "summary": "Veja fotos da partida entre Everton e Liverpool pelo Campeonato Inglês O post Veja fotos da partida entre Everton e Liverpool pelo Campeonato Inglês apareceu primeiro em…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261129__D8YB8BW__v1__HighRes__FblEngPrEvertonLiverpool.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/everton-x-liverpool-fotos-classico-ingles/",
+      "title": "Melhores momentos: Lyon 1 x 3 Monaco pelo Francês",
+      "summary": "Melhores momentos: Lyon 1 x 3 Monaco pelo Francês O post Melhores momentos: Lyon 1 x 3 Monaco pelo Francês apareceu primeiro em Gazeta Esportiva .",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/11/8xm6n5fm-1920Lyon.webp",
+      "link": "https://www.gazetaesportiva.com/todas-as-noticias/melhores-momentos-lyon-1-x-3-monaco-pelo-frances/",
       "source": "Gazeta Esportiva",
-      "published": 1795963289000
+      "published": 1795990401000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Tottenham ajusta os últimos detalhes em Hotspur Way antes do desafio contra o Sunderland",
-      "summary": "Os Spurs trabalham em campo para aperfeiçoar os últimos detalhes antes do duelo da Premier League contra o Sunderland. O post Tottenham ajusta os últimos detalhes em…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/11/s1ofxwdz-1920Tottenham.webp",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/tottenham-ajusta-os-ultimos-detalhes-em-hotspur-way-antes-do-desafio-contra-o-sunderland/",
+      "title": "Cuca elogia Neymar apesar de gripe, celebra marca como visitante e lamenta lesão de zagueiro",
+      "summary": "Cuca elogia Neymar apesar de gripe, celebra marca como visitante e lamenta lesão de zagueiro O post Cuca elogia Neymar apesar de gripe, celebra marca como visitante e…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/11/55670902990_8bc316eb1b_o.webp",
+      "link": "https://www.gazetaesportiva.com/times/santos/cuca-elogia-neymar-apesar-de-gripe-celebra-marca-como-visitante-e-lamenta-lesao-de-zagueiro/",
       "source": "Gazeta Esportiva",
-      "published": 1795962230000
+      "published": 1795990342000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Paulo Ricardo Melo conquista prata no Grand Prix Final de Taekwondo",
-      "summary": "Paulo Ricardo Melo conquista prata no Grand Prix Final de Taekwondo O post Paulo Ricardo Melo conquista prata no Grand Prix Final de Taekwondo apareceu primeiro em…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/11/SaveClip.App_829269531_18491997697105419_8840304618272544604_n.webp",
-      "link": "https://www.gazetaesportiva.com/mais-esportes/paulo-ricardo-melo-prata-grand-prix-taekwondo/",
+      "title": "Com gol brasileiro, Monaco de Filipe Luís bate Lyon e volta a vencer no Francês",
+      "summary": "Com gol brasileiro, Monaco de Filipe Luís bate Lyon e volta a vencer no Francês O post Com gol brasileiro, Monaco de Filipe Luís bate Lyon e volta a vencer no Francês…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261129__D8YX9B9__v1__MidRes__FblFraLigue1LyonMonaco.webp",
+      "link": "https://www.gazetaesportiva.com/times/monaco/com-gol-brasileiro-monaco-de-filipe-luis-bate-lyon-e-volta-a-vencer-no-frances/",
       "source": "Gazeta Esportiva",
-      "published": 1795962149000
+      "published": 1795990114000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Arsenal se prepara para o duelo pelo título contra o Manchester City",
-      "summary": "Os Gunners se preparam para enfrentar o Manchester City neste domingo, no Emirates Stadium, recebendo os Citizens pela primeira vez em um jogo da liga desde que…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/11/er568hcx-1920Arsenal.webp",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/arsenal-se-prepara-para-o-duelo-pelo-titulo-contra-o-manchester-city/",
+      "title": "Veja as fotos de Porto x Sporting pelo Português",
+      "summary": "O post Veja as fotos de Porto x Sporting pelo Português apareceu primeiro em Gazeta Esportiva .",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261129__D8Z63U4__v1__MidRes__FblPorLigaPortoSporting.webp",
+      "link": "https://www.gazetaesportiva.com/times/porto/veja-as-fotos-de-porto-x-sporting-pelo-portugues/",
       "source": "Gazeta Esportiva",
-      "published": 1795962074000
+      "published": 1795989992000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Pochettino admite que o início no Manchester United tem sido mais difícil do que esperava",
-      "summary": "Mauricio Pochettino reflete sobre o início complicado no Manchester United após a derrota por 4 a 0 para o Brentford em Old Trafford, que deixa os Red Devils na zona de…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/11/1c54vj3h-1920Pochettino.webp",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/pochettino-admite-que-o-inicio-no-manchester-united-tem-sido-mais-dificil-do-que-esperava/",
+      "title": "Oposição elege 60 conselheiros e faz maioria no conselho deliberativo do São Paulo",
+      "summary": "Oposição elege 60 conselheiros e faz maioria no conselho deliberativo do São Paulo O post Oposição elege 60 conselheiros e faz maioria no conselho deliberativo do São…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/11/855574697-55364391151a59524a3f1k-e1782915786455.webp",
+      "link": "https://www.gazetaesportiva.com/times/sao-paulo/oposicao-elege-60-conselheiros-e-faz-maioria-no-conselho-deliberativo-do-sao-paulo/",
       "source": "Gazeta Esportiva",
-      "published": 1795961943000
+      "published": 1795988777000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Cyberpunk 2077 e Silent Hill 2 muito baratos, e mais! Veja as indicações de games",
-      "summary": "Domingo é o dia da nossa tradicional lista de indicações de games da semana, para que você possa escolher o que jogar nos próximos dias. O grande destaque desta vez é…",
-      "image": "https://www.estadao.com.br/resizer/v2/JDS2GZ6JQBNTLFLQDXFMKRJAAE.jpg?quality=80&amp;auth=cb574b3b970cbf7325daae0f3e8ba546ed3c9d0669a7ee77661bc0bc41212d35&amp;width=710",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/cyberpunk-2077-e-silent-hill-2-muito-baratos-e-mais-veja-as-indicacoes-de-games/",
+      "title": "Cão-robô usa IA para percorrer trilha de 10 km nos Alpes suíços",
+      "summary": "Desenvolvido por pesquisadores da ETH Zurique e da Apple, o cão-robô usa GPT-4 e sensores para escolher rotas, mas ainda depende de internet O post Cão-robô usa IA para…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/Super-human-senses-new-1024x610.jpg",
+      "link": "https://olhardigital.com.br/2026/11/29/robotica/cao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos/",
+      "source": "Olhar Digital",
+      "published": 1795986128000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "BYD anuncia a Whale, minivan elétrica com até 900 km de autonomia",
+      "summary": "Com 5,27 metros de comprimento e espaço para sete passageiros, a minivan elétrica BYD Whale promete recarregar de 10% a 70% em cinco minutos O post BYD anuncia a Whale,…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/byd-whale-1-1024x676.webp",
+      "link": "https://olhardigital.com.br/2026/11/29/carros-e-tecnologia/byd-anuncia-a-whale-minivan-eletrica-com-ate-900-km-de-autonomia/",
+      "source": "Olhar Digital",
+      "published": 1795983765000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Conheça todos os aplicativos de GTA 6 e suas inspirações reais",
+      "summary": "Assim como na vida real, em GTA 6 Jason e Lucia têm seus próprios celulares para realizar atividades cotidianas em Leonida. Os smartphones dos protagonistas contam com…",
+      "image": "https://www.estadao.com.br/resizer/v2/VK6YHQ7OZVDUTH3CRCVIHTPN3M.jpg?quality=80&amp;auth=4132c38b12b1b6f8880e5c9dee962e0204b9848aeee0c2c176eab8958f6fc2fc&amp;width=710",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/conheca-todos-os-aplicativos-de-gta-6-e-suas-inspiracoes-reais/",
       "source": "Novidades do TecMundo",
-      "published": 1795960800000
+      "published": 1795983300000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Árvores em Marte? Entenda o fenômeno criado por gelo seco",
-      "summary": "Entenda como a sublimação do dióxido de carbono movimenta a areia, modifica as dunas marcianas e cria marcas que desaparecem no verão. O post Árvores em Marte? Entenda o…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/mars-forests-upside-down.webp",
-      "link": "https://olhardigital.com.br/2026/11/29/ciencia-e-espaco/arvores-em-marte-entenda-o-fenomeno-criado-por-gelo-seco/",
+      "title": "Galáxia de 13 bilhões de anos guarda pistas das primeiras estrelas",
+      "summary": "Estudo publicado na revista Nature analisa uma galáxia de 13 bilhões de anos para entender como surgiram os elementos químicos no Universo O post Galáxia de 13 bilhões…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/08/shutterstock_2092487500-1024x583.jpg",
+      "link": "https://olhardigital.com.br/2026/11/29/ciencia-e-espaco/galaxia-de-13-bilhoes-de-anos-guarda-pistas-das-primeiras-estrelas/",
       "source": "Olhar Digital",
-      "published": 1795960274000
+      "published": 1795981846000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Resultado da Quina Friday: veja números e ganhadores do concurso 7173 (domingo, 29/11)",
-      "summary": "O sorteio de R$ 80 milhão do concurso 7173 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio O post Resultado da Quina Friday:…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/11/29/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7173-domingo-29-11/",
+      "title": "Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador",
+      "summary": "Entenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador O post Escolas dos EUA…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/ia-educacao-1024x666.jpg",
+      "link": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/",
       "source": "Olhar Digital",
-      "published": 1795959000000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3830 (domingo, 15/11)",
-      "summary": "O sorteio do concurso 3841 da Lotofácil acontece na manhã deste domingo (29), às 11h. O prêmio está estimado em R$ 2 milhões O post Resultado da Lotofácil de hoje: veja…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/11/29/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3830-domingo-15-11-2/",
-      "source": "Olhar Digital",
-      "published": 1795959000000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Resultado da Mega-Sena de hoje: veja números e ganhadores do concurso 3092 (domingo, 29/11)",
-      "summary": "O sorteio do concurso 3092 da Mega-Sena acontece na manhã deste domingo (29), às 11h. O prêmio desta loteria está estimado em R$ 75 milhões. Os números sorteados da…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/11/29/internet-e-redes-sociais/resultado-da-mega-sena-de-hoje-veja-numeros-e-ganhadores-do-concurso-3092-domingo-29-11/",
-      "source": "Olhar Digital",
-      "published": 1795958940000
+      "published": 1795974933000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Vídeo mostra filha de influenciadora dando choques nos pais e repercute em RO; física explica fenômeno",
-      "summary": "Bebê dá 'choques' nos pais, fica com cabelo arrepiado e vídeo viraliza em RO Um vídeo publicado pela influenciadora Duda Pessoa ganhou repercussão na internet durante a…",
-      "image": "https://s2-g1.glbimg.com/HyD4tj9HzV9Ut8jSFCwtguWMoi4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/S/sS5O2FR9CPhcna9vwCtw/design-sem-nome-17-.png",
-      "link": "https://g1.globo.com/ro/rondonia/noticia/2026/11/29/video-mostra-filha-de-influenciadora-dando-choques-nos-pais-e-repercute-em-ro-fisica-explica-fenomeno.ghtml",
+      "title": "Homem mata irmão mais novo com golpe de 'mata-leão' na frente da mãe em SP; polícia diz que foi legítima defesa, e suspeito foi solto",
+      "summary": "Caso foi registrado no 73º DP, Jaçanã, Zona Norte de São Paulo. Reprodução/Google Maps Um homem de 30 anos foi detido após matar o irmão de 28 com o golpe conhecido como…",
+      "image": "https://s2-g1.glbimg.com/E1p3-qAP2G1xAg0r43PkVgb6GUs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/c/QIwK1pRiWyeFNQ7iKvWQ/fotojet-2026-11-29t160348.062.jpg",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/29/homem-mata-irmao-mais-novo-com-golpe-de-mata-leao-na-frente-da-mae-em-sp-policia-diz-que-foi-legitima-defesa-e-suspeito-foi-solto.ghtml",
       "source": "g1",
-      "published": 1795962826000
+      "published": 1795990509000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Eisenkot esfria perspectiva de governo com Netanyahu após reunião",
-      "summary": "Gadi Eisenkot, líder do partido Yashar, de centro-direita de Israel , pareceu minimizar as perspectivas de formar um governo de unidade com o atual primeiro-ministro…",
-      "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/eisenkot-esfria-perspectiva-de-governo-com-netanyahu-apos-reuniao.shtml",
-      "source": "Folha de S.Paulo",
-      "published": 1795962780000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Resultados das Loterias Caixa",
-      "summary": "Resultados das Loterias Caixa O g1 transmite todos os sorteios das Loterias Caixa de domingo a segunda. Favorite esta página e acompanhe todos os sorteios.. Os sorteios…",
-      "image": "https://s2-g1.glbimg.com/TYUj5G-ZAz5mYqN0uQwgnihJsmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/O/HbhSAMTXWWGVQevkl8bQ/captura-de-tela-2026-06-25-205539.png",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+      "title": "Acidente entre carro e caminhão mata homem em Volta Redonda",
+      "summary": "Acidente entre carro e caminhão mata homem em Volta Redonda Divulgação/Corpo de Bombeiros mUm Um acidente envolvendo um carro e um caminhão matou um homem na tarde deste…",
+      "image": "https://s2-g1.glbimg.com/b3u-n_tX-hCsG6i-2cEG1w3AuXc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/Q/WtK37gSGqbNFeuf8eSzA/whatsapp-image-2026-11-29-at-18.22.35.png",
+      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/29/acidente-entre-carro-e-caminhao-mata-homem-em-volta-redonda.ghtml",
       "source": "g1",
-      "published": 1795962620000
+      "published": 1795990459000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Trineto da Princesa Isabel, 'príncipe' Dom Rafael se casa e é excluído da 'linha sucessória' da Casa Imperial do Brasil",
-      "summary": "Dom Rafael de Orleans e Bragança se casa na Itália Reprodução / redes sociais Rafael de Orleans e Bragança, de 40 anos, trineto da Princesa Isabel, se casou com a…",
-      "image": "https://s2-g1.glbimg.com/x7imcSu98hB4prWuoMZiKRfdRPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/S/GI17y6RSuxFxX68XKReg/monarquia4.jpg",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/29/trineto-da-princesa-isabel-principe-dom-rafael-se-casa.ghtml",
+      "title": "Tabacaria é interditada por permitir uso de narguilé em local fechado em Várzea Grande (MT)",
+      "summary": "Uma tabacaria foi interditada após continuar permitindo o uso de narguilé em ambiente fechado em Várzea Grande (MT) Prefeitura de Várzea Grande Uma tabacaria foi…",
+      "image": "https://s2-g1.glbimg.com/49kdFRqF8dZPs5va7Mk9N_JL4Ts=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/n/M5CHYcSJ6BV1ZvkBKqfA/enem-33-.png",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/11/29/tabacaria-e-interditada-por-permitir-uso-de-narguile-em-local-fechado-em-varzea-grande-mt.ghtml",
       "source": "g1",
-      "published": 1795962595000
+      "published": 1795990411000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Homem é preso suspeito de tentar estrangular e agredir namorada no Sertão da Paraíba",
-      "summary": "Homem é preso suspeito de tentar estrangular e agredir namorada no Sertão da Paraíba Divulgação/PM Um homem de 28 anos, que não teve a identidade divulgada, foi preso…",
-      "image": "https://s2-g1.glbimg.com/vTPX1R2VOmc_5nH19UWTRx9ds4I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/k/wJ4bqBQBAn0BX7J9EAvw/whatsapp-image-2026-11-29-at-10.57.17-1-.jpeg",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/11/29/homem-e-preso-suspeito-de-tentar-estrangular-e-agredir-namorada-no-sertao-da-paraiba.ghtml",
+      "title": "Contas de água atrasadas da Cosama podem ser negociadas com até 100% de desconto no AM; veja como",
+      "summary": "Clientes da Cosama podem renegociar contas atrasadas com descontos de até 100% no AM Fotos: Reprodução/Cosama Quem tem contas de água atrasadas no Amazonas poderá…",
+      "image": "https://s2-g1.glbimg.com/d1GS3PnmV35MljgH-0QLMXM0hCI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/g/QEKq95Rde5iNZd1BYtrQ/cosama.jpg",
+      "link": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/11/29/contas-de-agua-atrasadas-da-cosama-podem-ser-negociadas-com-ate-100percent-de-desconto-no-am-veja-como.ghtml",
       "source": "g1",
-      "published": 1795962559000
+      "published": 1795990309000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Jovem é revistado por dupla em moto e morto a tiros em Teresina; vítima não tinha passagens pela polícia",
+      "summary": "Jovem é abordado por dupla em moto, revistado e morto a tiros em Teresina Reprodução Um homem identificado como Gabriel Pereira de Oliveira, de 25 anos, foi morto a…",
+      "image": "https://s2-g1.glbimg.com/uBXxs44WqE7ySSC-t6_pJnZ_WtU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/j/A5JNGAQyAdsHAYP2K4Qg/edicao-imagens-g1-88-.jpg",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/jovem-morto-tiros.ghtml",
+      "source": "g1",
+      "published": 1795990204000
     }
   ]
 }
