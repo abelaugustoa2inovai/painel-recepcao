@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-07T01:37:55.950Z",
+  "updatedAt": "2026-12-07T10:46:47.228Z",
   "count": 25,
   "items": [
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Do noroeste de SP para festivais internacionais: curta de terror mistura saci e lobisomem com conflito agrário",
+      "summary": "Filmado no noroeste de SP, curta de terror circula por festivais nacionais e estrangeiros Uma menina que busca nos ensinamentos da avó uma forma de proteger a família de…",
+      "image": "https://s2-g1.glbimg.com/BU4-ioDxAK4lnURrX3r2DfGSmKc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/E/FSzIXfTpSr430Q2w0vOw/gorro1.jpeg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/07/do-noroeste-de-sp-para-festivais-internacionais-curta-de-terror-mistura-saci-e-lobisomem-com-conflito-agrario.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1796638725000
+    },
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
@@ -43,214 +53,204 @@
       "published": 1796564793000
     },
     {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Mulheres negras encontram no empreendedorismo os caminhos para conquistar autonomia em Olímpia",
-      "summary": "Mulheres pretas representam mais de 50% das empresárias na região noroeste de SP Uma boneca de pano feita para lidar com o esgotamento profissional e uma receita de…",
-      "image": "https://s2-g1.glbimg.com/Yh6Xjzw_VSfCGjdznAGao61GYdE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/7/VWIrcsSOuLtX7toDJb4Q/formato-padrao-imagens-g1-1-.jpg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/06/mulheres-negras-encontram-no-empreendedorismo-os-caminhos-para-conquistar-autonomia-em-olimpia.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1796554801000
+      "category": "mercado",
+      "categoryLabel": "Mercado",
+      "title": "Camil (CAML3) cancela ações em tesouraria e aprova novo programa de recompra",
+      "summary": "Procon-SP monitora preços do arroz para evitar especulação \" data-image-caption=\" Arroz (Foto: Marcelo Casal Jr./Agência Brasil) \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2024/05/Captura-de-tela-2024-05-17-192339.png?fit=300%2C173&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/camil-caml3-cancela-acoes-em-tesouraria-e-aprova-novo-programa-de-recompra/",
+      "source": "InfoMoney",
+      "published": 1796638565000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Milei volta a criticar Lula em suas redes sociais",
-      "summary": "Argentina&#8217;s President Javier Milei addresses the 81st United Nations General Assembly (UNGA) at UN headquarters in New York City, US, September 23, 2026.…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/2026-09-23T153541Z_807038525_RC23PNANFL5E_RTRMADP_3_UN-ASSEMBLY.jpg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/",
+      "title": "Minidólar (WDOF27): dólar sustenta alta e mira os 5.800 pontos; confira a análise",
+      "summary": "Gráfico de 15 minutos do minidólar (WDOF27) mostra tendência de alta, com topos e fundos ascendentes, sustentação da LTA e aproximação de regiões relevantes de…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Grafico-de-15-min-do-MINIDOLAR-04.12.2026.jpeg?fit=300%2C152&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-07122026/",
       "source": "InfoMoney",
-      "published": 1796596380000
+      "published": 1796638020000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Netanyahu ameaça derrubar eventual governo liderado por Eisenkot",
-      "summary": "O primeiro-ministro israelense, Benjamin Netanyahu, discursa em Jerusalém em cerimônia em memória dos três anos do ataque do Hamas – 05/10/2026 (Foto Debbie Hil/Pool via…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Benjamin-Netanyahu.jpg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/mundo/netanyahu-ameaca-derrubar-eventual-governo-liderado-por-eisenkot/",
+      "title": "Mini-índice (WINZ26): perda dos 170 mil pontos pode abrir caminho para mais quedas",
+      "summary": "Gráfico de 15 minutos do mini-índice (WINZ26) mostra consolidação dentro de uma tendência principal de baixa, com médias móveis descendentes e atenção aos limites da…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Grafico-de-15-min-do-MINI-INDICE-04.12.2026.jpeg?fit=300%2C151&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-07122026/",
       "source": "InfoMoney",
-      "published": 1796595240000
+      "published": 1796637900000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Palmeiras decide no 1º tempo, vence Grêmio e é pentacampeão da Copa do Brasil",
-      "summary": "Soccer Football &#8211; Copa Libertadores &#8211; Final &#8211; Palmeiras v Estudiantes La Plata &#8211; Estadio Centenario, Montevideo, Uruguay &#8211; November 28,…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/palmeiras.png?fit=300%2C202&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/esportes/palmeiras-decide-no-1o-tempo-vence-gremio-e-e-pentacampeao-da-copa-do-brasil/",
+      "title": "Day Trade hoje (7): Ibovespa tem 4 quedas seguidas e Bitcoin futuro despenca 15%",
+      "summary": "Ibovespa acumula quatro sessões consecutivas de perdas, enquanto minidólar busca ampliar movimento de alta e Bitcoin futuro apresenta sobrevenda acentuada o que favorece…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2024/12/Daytrade-hoje.jpg?fit=300%2C169&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-07122026/",
       "source": "InfoMoney",
-      "published": 1796591580000
+      "published": 1796637780000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
-      "summary": "Homem caminha em frente ao prédio do Federal Reserve, em Washington &#8211; 16/12/2015 (Foto: REUTERS/Kevin Lamarque) \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Federal-Reserve.jpg?fit=300%2C193&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/",
+      "title": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+      "summary": "(Foto: Kylie Cooper / Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T184019Z_339298274_RC2UROA9OB6S_RTRMADP_3_USA-TRUMP-1.…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T184019Z_339298274_RC2UROA9OB6S_RTRMADP_3_USA-TRUMP-1.jpg?fit=300%2C191&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mundo/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
       "source": "InfoMoney",
-      "published": 1796587200000
-    },
-    {
-      "category": "mercado",
-      "categoryLabel": "Mercado",
-      "title": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
-      "summary": "Jair, Flávio e Eduardo Bolsonaro &#8211; Reprodução \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Bolsonaros-1024x614-1.webp?fit=300%2C180&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/",
-      "source": "InfoMoney",
-      "published": 1796586448000
+      "published": 1796634957000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Renato Gaúcho avalia fim de ano do Grêmio como positivo e despista sobre renovação",
-      "summary": "Renato Gaúcho avalia fim de ano do Grêmio como positivo e despista sobre renovação O post Renato Gaúcho avalia fim de ano do Grêmio como positivo e despista sobre…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NJ8DU__v1__MidRes__FblBraCopaDoBrasilGremioPalmeiras.webp",
-      "link": "https://www.gazetaesportiva.com/times/gremio/renato-gaucho-avalia-temporada-gremio-renovacao-2027/",
+      "title": "Gabigol exalta Neymar e revela admiração pelo companheiro de Santos: “É um cara sensacional”",
+      "summary": "Gabigol exalta Neymar e revela admiração pelo companheiro de Santos: “É um cara sensacional” O post Gabigol exalta Neymar e revela admiração pelo companheiro de Santos:…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/55687389554_770faa07ca_k.webp",
+      "link": "https://www.gazetaesportiva.com/times/santos/gabigol-exalta-neymar-e-revela-admiracao-pelo-companheiro-de-santos-e-um-cara-sensacional/",
       "source": "Gazeta Esportiva",
-      "published": 1796606541000
+      "published": 1796637656000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Aniversariante, Flaco comemora gol em final e exalta ambição do Palmeiras: “Muita fome de vencer”",
-      "summary": "Aniversariante, Flaco comemora gol e título e exalta ambição do Palmeiras O post Aniversariante, Flaco comemora gol em final e exalta ambição do Palmeiras: “Muita fome…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NJ8F7__v1__MidRes__FblBraCopaDoBrasilGremioPalmeiras.webp",
-      "link": "https://www.gazetaesportiva.com/times/palmeiras/aniversariante-flaco-comemora-gol-em-final-e-exalta-ambicao-do-palmeiras-muita-fome-de-vencer/",
+      "title": "Paulinho explica ausência no Intercontinental e projeta retorno em 2027 no Palmeiras",
+      "summary": "Paulinho só volta a campo pelo Palmeiras em 2027, mas sem data certa definida. O camisa 10 do Verdão não viajará com o restante do elenco para o Catar para a disputa da…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/21102026_cg_palmeiras_7047_86.webp",
+      "link": "https://www.gazetaesportiva.com/times/palmeiras/paulinho-explica-ausencia-no-intercontinental-e-projeta-retorno-em-2027-no-palmeiras/",
       "source": "Gazeta Esportiva",
-      "published": 1796604206000
+      "published": 1796637625000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Abel diz viver sua “melhor versão” após terceiro título do Palmeiras em 2026: “Estou mais leve”",
-      "summary": "Abel Ferreira afirmou que vive sua “melhor versão” como treinador após a conquista da Copa do Brasil, o terceiro título do Palmeiras na temporada de 2026. Após a vitória…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261128__D8X7828__v1__MidRes__FblLibertadoresPalmeirasEstudiantes.webp",
-      "link": "https://www.gazetaesportiva.com/times/palmeiras/abel-diz-viver-sua-melhor-versao-apos-terceiro-titulo-do-palmeiras-em-2026-estou-mais-leve/",
+      "title": "Basílio avalia temporada do Corinthians e opina sobre Janikian",
+      "summary": "Basílio avalia temporada do Corinthians e opina sobre Janikian O post Basílio avalia temporada do Corinthians e opina sobre Janikian apareceu primeiro em Gazeta…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/IMG_2221.webp",
+      "link": "https://www.gazetaesportiva.com/times/corinthians/basilio-avalia-temporada-corinthians-e-comenta-sergio-janikian/",
       "source": "Gazeta Esportiva",
-      "published": 1796601862000
+      "published": 1796637614000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Presidente eleito do Corinthians, Janikian garante Seedorf e Julio Cesar para 2027",
-      "summary": "Presidente eleito do Corinthians, Janikian garante Seedorf e Julio Cesar para 2027 O post Presidente eleito do Corinthians, Janikian garante Seedorf e Julio Cesar para…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/11/17959108599ef2ed4b7fd2c810847ffa5fa85bce38.webp",
-      "link": "https://www.gazetaesportiva.com/times/corinthians/sergio-janikian-mantem-seedorf-julio-cesar-corinthians-2027/",
+      "title": "Santos tem oito jogadores em fim de contrato e precisa definir elenco para 2027",
+      "summary": "Santos tem oito jogadores em fim de contrato e precisa definir elenco para 2027 O post Santos tem oito jogadores em fim de contrato e precisa definir elenco para 2027…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/55687389554_0293716a38_o-2.webp",
+      "link": "https://www.gazetaesportiva.com/times/santos/santos-tem-oito-jogadores-em-fim-de-contrato-e-precisa-definir-elenco-para-2027/",
       "source": "Gazeta Esportiva",
-      "published": 1796599024000
+      "published": 1796637607000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
-      "summary": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17 O post Brasil x Itália: onde assistir ao vivo, horário e escalações…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_07763_7c1922b5a4.webp",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/",
+      "title": "São Paulo utilizou 47 jogadores em 2026; veja raio-x do elenco na temporada",
+      "summary": "São Paulo utilizou 47 jogadores em 2026; veja raio-x do elenco na temporada O post São Paulo utilizou 47 jogadores em 2026; veja raio-x do elenco na temporada apareceu…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/55675932888_2412c8b53a_o.webp",
+      "link": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-47-jogadores-utilizados-temporada-2026/",
       "source": "Gazeta Esportiva",
-      "published": 1796598020000
+      "published": 1796637603000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "OpenAI afirma que o governo dos EUA quer supervisionar a criptografia das empresas de IA",
-      "summary": "O diretor executivo da OpenAI , Sam Altman , afirmou que o governo dos Estados Unidos pretende supervisionar o trabalho que as empresas líderes do setor de inteligência…",
-      "image": "https://www.estadao.com.br/resizer/v2/ZJIEGHTD5RE4XFB45IYAKI56SI.jpg?quality=80&amp;auth=733f14e71363ab1b40911ec0355a788b0351a176a2dfecf6cf5d9d4f1b57a9ad&amp;width=710",
-      "link": "https://www.estadao.com.br/tecmundo/openai-afirma-que-o-governo-dos-eua-quer-supervisionar-a-criptografia-das-empresas-de-ia/",
-      "source": "Novidades do TecMundo",
-      "published": 1796606640000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Path of Exile 2, Stage Tour e mais! Veja os lançamentos de games da semana",
-      "summary": "Você já sabe, domingo é dia da nossa lista de lançamentos de jogos, para que você possa programar a sua agenda nos próximos dias. O destaque dessa vez é Path of Exile 2…",
-      "image": "https://www.estadao.com.br/resizer/v2/NBQGZUJSI5B6NP7RB7DD3MROOE.jpg?quality=80&amp;auth=a55a74c4f5b3d1fcb6c82bcbc0ab225b4f41beda7f99138f965a5353015c3404&amp;width=710",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/path-of-exile-2-stage-tour-e-mais-veja-os-lancamentos-de-games-da-semana/",
-      "source": "Novidades do TecMundo",
-      "published": 1796596200000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Home office: 75 vagas para trabalho remoto internacional [06/12]",
-      "summary": "Quer trabalhar para o exterior sem sair de casa e ganhar em moeda forte? Em parceria com a Remotar , maior plataforma de vagas remotas do país, o TecMundo reuniu novas…",
-      "image": "https://www.estadao.com.br/resizer/v2/6WG2OO7UNVEQRHM6YM34N3LWVM.jpeg?quality=80&amp;auth=c9314ef067a3a8b1aea969880c24cca09851b839483c8d03bd6918052a5fbb8f&amp;width=1150",
-      "link": "https://www.estadao.com.br/tecmundo/home-office-75-vagas-para-trabalho-remoto-internacional-0612/",
-      "source": "Novidades do TecMundo",
-      "published": 1796594400000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Play Store oferece apps pagos de graça por tempo limitado; baixe agora",
-      "summary": "A Play Store disponibilizou mais uma seleção de aplicativos pagos gratuitamente por tempo limitado nesta sexta-feira (4). As ofertas da semana incluem ferramentas para…",
-      "image": "https://www.estadao.com.br/resizer/v2/PQBYMCWZ5JBCPKAWOSEIPZPBGE.webp?quality=80&amp;auth=2cb938d70e391746829cba909f441377000e5bb9055d7302934c9cc5a7fc0fc3&amp;width=710",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/play-store-oferece-apps-pagos-de-de-graca-por-tempo-limitado-baixe-agora/",
-      "source": "Novidades do TecMundo",
-      "published": 1796590800000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Quem é Kang Wei, marido de Alice Huang e peça central do escândalo da Nvidia",
-      "summary": "Financista chinês construiu negócios bilionários de data centers, acumulou problemas judiciais e é suspeito de manter ligações com a inteligência de Pequim O post Quem é…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-09-as-18.15.12-1-1024x795.png",
-      "link": "https://olhardigital.com.br/2026/12/06/pro/quem-e-kang-wei-marido-de-alice-huang-e-peca-central-do-escandalo-da-nvidia/",
+      "title": "Resumo do OD: Telescópio Roman abre os olhos; robôs vão tomar Dubai; alerta na internet!",
+      "summary": "IAs ainda não lançadas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais O post Resumo do OD: Telescópio Roman…",
+      "image": "",
+      "link": "https://olhardigital.com.br/2026/12/07/pro/resumo-do-od-telescopio-roman-abre-os-olhos-robos-vao-tomar-dubai-alerta-na-internet/",
       "source": "Olhar Digital",
-      "published": 1796590793000
+      "published": 1796636400000
     },
     {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "'Golpe de Estado vai sair muito barato', diz leitora sobre lei da dosimetria",
-      "summary": "Apostas online Leia mais (12/06/2026 - 22h35)",
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Criminosos usam falsas ferramentas automotivas no GitHub para aplicar golpes",
+      "summary": "Cibercriminosos criaram ao menos 16 repositórios falsos na plataforma GitHub para enganar técnicos automotivos, oficinas mecânicas e pesquisadores. Os projetos se passam…",
+      "image": "https://www.estadao.com.br/resizer/v2/R5OWLDISORCZZGQNZE4JXPF45E.png?quality=80&amp;auth=4d9e80a24bf793ed732309c3de21b29869a716dc32e3343607beadb690fb5366&amp;width=710",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/criminosos-usam-falsas-ferramentas-automotivas-no-github-para-aplicar-golpes/",
+      "source": "Novidades do TecMundo",
+      "published": 1796634000000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "HBO Max: lançamentos da semana (7 a 13 de dezembro)",
+      "summary": "O filme de terror O Assobiador e o episódio final da segunda temporada de Cidade de Deus: A Luta Não Para são os destaques da semana na HBO Max O post HBO Max:…",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/golpe-de-estado-vai-sair-muito-barato-diz-leitora-sobre-lei-da-dosimetria.shtml",
-      "source": "Folha de S.Paulo",
-      "published": 1796607300000
+      "link": "https://olhardigital.com.br/2026/12/07/cinema-e-streaming/hbo-max-lancamentos-da-semana-7-a-13-de-dezembro/",
+      "source": "Olhar Digital",
+      "published": 1796632800000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Amazon Prime Video: lançamentos da semana (7 a 13 de dezembro)",
+      "summary": "Entre o que chega nesta semana ao Prime Video, estão os filmes Dia D, de Steven Spielberg, e Cara de Barro, da DC; confira a lista completa O post Amazon Prime Video:…",
+      "image": "",
+      "link": "https://olhardigital.com.br/2026/12/07/cinema-e-streaming/amazon-prime-video-lancamentos-da-semana-7-a-13-de-dezembro/",
+      "source": "Olhar Digital",
+      "published": 1796630520000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Disney+: lançamentos da semana (7 a 13 de dezembro)",
+      "summary": "Only Murders retorna com novos episódios, agora em Londres, enquanto Percy Jackson e os Olimpianos encerra sua terceira temporada O post Disney+: lançamentos da semana…",
+      "image": "",
+      "link": "https://olhardigital.com.br/2026/12/07/cinema-e-streaming/disney-lancamentos-da-semana-7-a-13-de-dezembro/",
+      "source": "Olhar Digital",
+      "published": 1796629200000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Astronauta da Artemis 2 conta como foi chegar à Lua e revela perrengue com banheiro no espaço",
-      "summary": "Fantástico faz entrevista exclusiva com piloto da missão Artemis 2: \"Parece ficção científica\" O astronauta americano Victor Glover, um dos quatro tripulantes da Artemis…",
-      "image": "https://s2-g1.glbimg.com/gakRkR4-YRvK2xwnjQfpaQBBOlQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/u/EmADfWSOejbULoF4pCfw/videoframe-572328.png",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/astronauta-da-artemis-2-conta-como-foi-chegar-a-lua-e-revela-perrengue-com-banheiro-no-espaco.ghtml",
+      "title": "Piloto que sobrevoou Cuba com panfletos desaparece após acidente, diz imprensa dos EUA",
+      "summary": "Piloto canadense despeja panfletos em Havana contra regime cubano Um piloto que lançou panfletos de um pequeno avião sobre a capital de Cuba está desaparecido após cair…",
+      "image": "https://s2-g1.glbimg.com/ATloGSIZKgulg-mhsfibndKCuL8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/G/WUHktqQkC9hhpYEa6X8Q/foto-1200x800-preta.png",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/07/piloto-que-sobrevoou-cuba-panfletos-desaparece-acidente.ghtml",
       "source": "g1",
-      "published": 1796606442000
+      "published": 1796640141000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "EUA admitem que caça derrubado no Irã foi alvejado por engano por forças americanas",
-      "summary": "As Forças Armadas dos Estados Unidos informaram neste domingo (6) que um de seus caças F-16, derrubado perto do Irã há dois dias, provavelmente foi alvejado por engano…",
+      "title": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
+      "summary": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-admitem-que-caca-derrubado-no-ira-foi-alvejado-por-engano-por-forcas-americanas.shtml",
-      "source": "Folha de S.Paulo",
-      "published": 1796606100000
+      "link": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
+      "source": "g1",
+      "published": 1796640044000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "USP, Unesp e Unicamp ultrapassam os limites do ensino superior",
-      "summary": "Em um momento em que inovação , desenvolvimento tecnológico e formação de recursos humanos qualificados ocupam lugar de destaque na sociedade contemporânea, as…",
+      "title": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
+      "summary": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/usp-unesp-e-unicamp-ultrapassam-os-limites-do-ensino-superior.shtml",
-      "source": "Folha de S.Paulo",
-      "published": 1796605200000
+      "link": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
+      "source": "g1",
+      "published": 1796640017000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Qualquer atrito sempre pode se tornar uma guerra, o pior nível de violência",
-      "summary": "O motivo de os homens fazerem guerras é uma pergunta que não pode ser respondida de forma simples. As guerras são diferentes entre si. Têm causas distintas e são…",
+      "title": "TV Integração de Uberaba ao vivo: assista aos telejornais",
+      "summary": "TV Integração de Uberaba ao vivo: assista aos telejornais",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/luizfelipeponde/2026/12/qualquer-atrito-sempre-pode-se-tornar-uma-guerra-o-pior-nivel-de-violencia.shtml",
-      "source": "Folha de S.Paulo",
-      "published": 1796605200000
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
+      "source": "g1",
+      "published": 1796639992000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "TV Integração de Uberlândia ao vivo: assista aos telejornais",
+      "summary": "TV Integração de Uberlândia ao vivo: assista aos telejornais",
+      "image": "",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberlandia.ghtml",
+      "source": "g1",
+      "published": 1796639971000
     }
   ]
 }
