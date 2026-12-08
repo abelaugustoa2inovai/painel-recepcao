@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-08T00:59:07.444Z",
+  "updatedAt": "2026-12-08T12:37:02.890Z",
   "count": 25,
   "items": [
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Motorista que gravou queda de helicóptero diz que parou para filmar por curiosidade: 'Susto foi grande'",
+      "summary": "Helicóptero com três pessoas cai em Gabriel Monteiro A curiosidade ao ver um helicóptero parado no ar no meio da estrada durante uma viagem de rotina fez com que um…",
+      "image": "https://s2-g1.glbimg.com/7ltOFcMe6TsK_XIGP8reV3vpB0Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/j/1YBaEWRgWeaPCLmHE4ZA/queda-helicoptero.gif",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/08/motorista-que-gravou-queda-de-helicoptero-diz-que-parou-para-filmar-por-curiosidade-susto-foi-grande.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1796725171000
+    },
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
@@ -25,9 +35,9 @@
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
-      "title": "Passageira filma motor aberto no ar em avião que precisou retornar após decolagem no interior de SP: ‘Começamos a rezar’",
+      "title": "Passageira filma motor de avião aberto após decolagem no interior de SP: ‘Começamos a rezar’",
       "summary": "Passageira filma ‘tampa aberta’ em asa de avião com destino a Araçatuba após decolagem Uma das passageiras de Araçatuba (SP) que seguia no voo da Azul que precisou…",
-      "image": "https://s2-g1.glbimg.com/8GNi_mKjbSTAyz9qhCnUhizOj8Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/n/ITW2i0RsAsluGfi8WjJw/g1-45-.jpg",
+      "image": "https://s2-g1.glbimg.com/RPbvskwMcBkydcvjBYY4zVP-P3s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/q/VQaIeaRViSB32RNbIYvw/fotog18-ezgif.com-resize.gif",
       "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/07/passageira-filma-motor-aberto-no-ar-em-aviao-que-precisou-retornar-apos-decolagem-no-interior-de-sp-comecamos-a-rezar.ghtml",
       "source": "g1 > g1 Rio Preto",
       "published": 1796673256000
@@ -43,214 +53,204 @@
       "published": 1796668775000
     },
     {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Homem morre esfaqueado no pescoço após agressão a companheira em Araçatuba",
-      "summary": "Plantão Policial da Central de Polícia Judiciária (CPJ) de Araçatuba (SP), onde o caso foi registrado como homicídio Reprodução/TV TEM Um homem de 28 anos morreu após…",
-      "image": "https://s2-g1.glbimg.com/p-Sp8odtlFS4hrLdMcfUR9VmbKc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/s/pk6SqKRW6AD6HrajUEDg/g1-2026-10-29t092153.443.jpg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/07/homem-morre-esfaqueado-no-pescoco-apos-agressao-a-companheira-em-aracatuba.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1796660737000
+      "category": "mercado",
+      "categoryLabel": "Mercado",
+      "title": "Dólar hoje sobe a R$ 5,70 com pacote fiscal e expectativa pela Super Quarta",
+      "summary": "Notas de dólar -20/12/2025 (Foto: Majid Asgaripour/WANA &#8211; Agência de Notícias da Ásia Ocidental &#8211; via REUTERS) \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/04/2026-04-23T223943Z_1_LYNXMPEM3M1IY_RTROPTP_4_IRAN-ECONOMY.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/",
+      "source": "InfoMoney",
+      "published": 1796731968000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Dia de Sorte: confira o resultado do concurso 1366 sorteado nesta segunda (7)",
-      "summary": "Loteria Dia de Sorte, da Caixa Econômica (Foto: Divulgação) \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1366-sorteado-nesta-segunda-7/",
+      "title": "Brasil cobra imposto de país rico e entrega serviço de país pobre, diz Marcos Lisboa",
+      "summary": "Economista Marcos Lisboa fala sobre os desafios do Brasil no Onde Investir 2025, evento produzido pelo InfoMoney. Foto InfoMoney \" data-image-caption=\" O economista…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/01/marcos-lisboa_0a20d6.jpg?fit=300%2C169&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/politica/brasil-cobra-imposto-de-pais-rico-e-entrega-servico-de-pais-pobre-diz-marcos-lisboa/",
       "source": "InfoMoney",
-      "published": 1796689131000
+      "published": 1796731920000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Lotomania: confira o resultado do concurso 3008 sorteado nesta segunda-feira (7)",
-      "summary": "Foto: Divulgação \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/09/images.png?fit=735%2C417&quality=70&strip=all\" />Veja as 20 dezenas sorteadas…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/images.png?fit=300%2C170&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3008-sorteado-nesta-segunda-feira-7/",
-      "source": "InfoMoney",
-      "published": 1796688766000
+      "title": "Governo amplia renegociação de dívida rural; entenda",
+      "summary": "Produtores rurais e cooperativas agropecuárias que enfrentaram perdas de safra ou redução de renda poderão contratar novas linhas de crédito para renegociar dívidas . De…",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+      "source": "Feed Editoria",
+      "published": 1796731860000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro",
-      "summary": "Ex-presidente Jair Bolsonaro em sua casa em Brasília onde cumpre prisão domiciliar &#8211; 03/09/2025 (Foto: REUTERS/Diego Herculano) \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-12T152748Z_1_LYNXNPEL8B0PZ_RTROPTP_4_POLITICA-BOLSONARO-CONDENADO-SAIBAMAIS.jpg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/",
+      "title": "Vendas no varejo do Brasil avançam 0,1% em outubro, diz IBGE",
+      "summary": "Consumidora no Centro de São Paulo (Foto: REUTERS/ Paulo Whitaker) \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2024/12/Vendas-no-varejo.jpg?fit=300%2C212&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/economia/vendas-no-varejo-do-brasil-outubro-2026-ibge/",
       "source": "InfoMoney",
-      "published": 1796688558000
+      "published": 1796731855000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Lotofácil hoje, concurso 3848: confira o resultado sorteado neste segunda (7)",
-      "summary": "Lotofácil da Independência é um sorteio especial da Lotofácil, realizado em setembro. Foto: Marcelo Camargo/Agência Brasil \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/sorteio-lotofacil.webp?fit=300%2C225&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3848-confira-o-resultado-sorteado-neste-segunda-7/",
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+      "summary": "Índices futuros dos EUA avançam The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça appeared first on InfoMoney .",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Ibovespa-ao-vivo-31.jpeg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
       "source": "InfoMoney",
-      "published": 1796688477000
-    },
-    {
-      "category": "mercado",
-      "categoryLabel": "Mercado",
-      "title": "Quina hoje, concurso 7180: confira o resultado sorteado nesta segunda (7)",
-      "summary": "(Foto: Marcello Casal jr/Agência Brasil) \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/06/sao_joao_quina_loterias2506219977.webp?fit=300%2C225&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7180-confira-o-resultado-sorteado-nesta-segunda-7/",
-      "source": "InfoMoney",
-      "published": 1796688219000
+      "published": 1796731820000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Nova gestão do Corinthians terá Ricardinho como executivo de futebol",
-      "summary": "Corinthians acerta contratação de Ricardinho como novo executivo de futebol O post Nova gestão do Corinthians terá Ricardinho como executivo de futebol apareceu primeiro…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20241118__AGIF672017__v1__MidRes__FriendlyCharityMatchBarcelonaLegendsXPeleLege.webp",
-      "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acerta-contratacao-de-ricardinho-como-novo-executivo-de-futebol/",
+      "title": "Zabarnyi está de volta à Inglaterra, e PSG se prepara em Villa Park",
+      "summary": "Zabarnyi está de volta à Inglaterra, e PSG se prepara em Villa Park O post Zabarnyi está de volta à Inglaterra, e PSG se prepara em Villa Park apareceu primeiro em…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/Zabarnyi-e.webp",
+      "link": "https://www.gazetaesportiva.com/times/paris-saint-germain/zabarnyi-esta-de-volta-a-inglaterra-e-psg-se-prepara-em-villa-park/",
       "source": "Gazeta Esportiva",
-      "published": 1796688881000
+      "published": 1796731786000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Santos inicia troca do gramado da Vila Belmiro e ficará sem estádio até fevereiro",
-      "summary": "Santos troca gramado da Vila Belmiro; veja prazo da obra O post Santos inicia troca do gramado da Vila Belmiro e ficará sem estádio até fevereiro apareceu primeiro em…",
-      "image": "https://static.gazetaesportiva.com/uploads/53540243998_01da547558_o.jpg",
-      "link": "https://www.gazetaesportiva.com/times/santos/santos-troca-gramado-vila-belmiro/",
+      "title": "Palmeiras chega ao Catar e inicia preparação para estreia no Intercontinental",
+      "summary": "Palmeiras chega ao Catar e inicia preparação para estreia no Mundial O post Palmeiras chega ao Catar e inicia preparação para estreia no Intercontinental apareceu…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/snapgram.io_dcitjwv9tr29.webp",
+      "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-desembarca-catar-copa-intercontinental/",
       "source": "Gazeta Esportiva",
-      "published": 1796687672000
+      "published": 1796731133000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Por dentro do avião fretado pelo Palmeiras para viagem ao Mundial no Catar",
-      "summary": "Confira os bastidores do avião fretado pelo Palmeiras para a viagem ao Catar, com 42 suítes e camas preparadas para oferecer mais conforto à delegação durante o…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/HY9LboPWQAAI-Vf.webp",
-      "link": "https://www.gazetaesportiva.com/times/palmeiras/por-dentro-do-aviao-fretado-pelo-palmeiras-para-viagem-ao-mundial-no-catar/",
+      "title": "Assista aos melhores gols da semana da MLS",
+      "summary": "Assista ao melhores gols da semana da MLS O post Assista aos melhores gols da semana da MLS apareceu primeiro em Gazeta Esportiva .",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/semana.webp",
+      "link": "https://www.gazetaesportiva.com/mls/assista-aos-melhores-gols-da-semana-da-mls-8/",
       "source": "Gazeta Esportiva",
-      "published": 1796686816000
+      "published": 1796730247000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Com gol e assistência de Firmino e pênalti de Claudinho, Al Sadd goleia na Champions da Ásia",
-      "summary": "Com gol e assistência de Firmino e pênalti de Claudinho, Al Sadd goleia na Champions da Ásia O post Com gol e assistência de Firmino e pênalti de Claudinho, Al Sadd…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/42b65776-a915-4aa0-8871-e3d5197d5e84.webp",
-      "link": "https://www.gazetaesportiva.com/futebol/futebol-internacional/com-gol-e-assistencia-de-firmino-e-penalti-de-claudinho-al-sadd-goleia-na-champions-da-asia/",
+      "title": "Festa do penta: bastidores da comemoração do Palmeiras no gramado do Mané Garrincha",
+      "summary": "Festa do penta: bastidores da comemoração do Palmeiras no gramado do Mané Garrincha O post Festa do penta: bastidores da comemoração do Palmeiras no gramado do Mané…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NV6KQ__v2__MidRes__FblBraCopaDoBrasilGremioPalmeiras.webp",
+      "link": "https://www.gazetaesportiva.com/times/palmeiras/festa-do-penta-bastidores-da-comemoracao-do-palmeiras-no-gramado-do-mane-garrincha/",
       "source": "Gazeta Esportiva",
-      "published": 1796686387000
+      "published": 1796729226000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Michael Jordan doa R$ 113,4 milhões para fundo de apoio a ex-jogadores da NBA",
-      "summary": "Michael Jordan doa R$ 113,4 milhões para fundo de apoio a ex-jogadores da NBA O post Michael Jordan doa R$ 113,4 milhões para fundo de apoio a ex-jogadores da NBA…",
-      "image": "https://static.gazetaesportiva.com/uploads/2025/05/AFP__20240422__2149589700__v2__HighRes__NascarCupSeriesGeico500-scaled-aspect-ratio-512-320.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/nba/michael-jordan-doa-r-1134-milhoes-para-fundo-de-apoio-a-ex-jogadores-da-nba/",
+      "title": "Kompany: “Nenhum time do G8 ganhou a Champions ainda”",
+      "summary": "Kompany: “Nenhum time do G8 ganhou a Champions ainda” O post Kompany: “Nenhum time do G8 ganhou a Champions ainda” apareceu primeiro em Gazeta Esportiva .",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/11/i5b5q6f2-1920Kompany.webp",
+      "link": "https://www.gazetaesportiva.com/times/bayern/kompany-nenhum-time-do-g8-ganhou-a-champions-ainda-2/",
       "source": "Gazeta Esportiva",
-      "published": 1796685687000
+      "published": 1796728636000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Disney+, HBO Max, Netflix e Prime Video: veja os lançamentos da semana (7 a 13 de dezembro)",
-      "summary": "Disney+, HBO Max, Netflix e Prime Video recebem novas séries, filmes e temporadas entre 7 e 13 de dezembro, com destaque para o retorno de produções conhecidas e…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/07/cinema-e-streaming/disney-hbo-max-netflix-e-prime-video-veja-os-lancamentos-da-semana-7-a-13-de-dezembro/",
+      "title": "UE impõe novas regras à Amazon e à Microsoft para serviços de nuvem",
+      "summary": "A classificação da UE busca reduzir a dependência de grandes provedores e facilitar a troca de serviços de computação em nuvem O post UE impõe novas regras à Amazon e à…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2023/12/computacao-na-nuvem-1024x578.jpg",
+      "link": "https://olhardigital.com.br/2026/12/08/pro/ue-impoe-novas-regras-a-amazon-e-a-microsoft-para-servicos-de-nuvem/",
       "source": "Olhar Digital",
-      "published": 1796688000000
+      "published": 1796731456000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "CEO da Anthropic diz que EUA não devem frear IA se China continuar avançando",
-      "summary": "Em publicação no X, Dario Amodei reconheceu que as chances de Pequim aderir a uma pausa global são “muito baixas”, mas defendeu que a possibilidade seja tentada O post…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/eua_china_chips-1024x683.jpg",
-      "link": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/ceo-da-anthropic-diz-que-eua-nao-devem-frear-ia-se-china-continuar-avancando/",
-      "source": "Olhar Digital",
-      "published": 1796686899000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7180 (segunda, 07/12)",
-      "summary": "O sorteio de R$ 5,2 milhões do concurso 7180 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio O post Resultado da Quina de…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/07/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7180-segunda-07-12/",
-      "source": "Olhar Digital",
-      "published": 1796686800000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3848 (segunda, 07/12)",
-      "summary": "O sorteio do concurso 3848 da Lotofácil acontece na noite desta segunda-feira (7), às 21h. O prêmio está estimado em R$ 2 milhões O post Resultado da Lotofácil de hoje:…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/07/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3848-segunda-07-12/",
-      "source": "Olhar Digital",
-      "published": 1796686800000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "CEO da Epic Games volta a defender IA e afirma que empresa ‘está comprometida’ com a tecnologia",
-      "summary": "O Checkpoint desta segunda-feira (07) chega com declarações polêmicas de Tim Sweeney, CEO da Epic Games. Em publicação nas redes sociais, o executivo voltou a defender…",
-      "image": "https://www.estadao.com.br/resizer/v2/VG6PN4FJINCB3ESPEOCIKF2OUQ.jpg?quality=80&amp;auth=40171dfa72f8aebf36c5ff30b5aa00439a92128ab1d86c2030b467c43cc326e6&amp;width=710",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/ceo-da-epic-games-volta-a-defender-ia-e-afirma-que-empresa-esta-comprometida-com-a-tecnologia/",
+      "title": "Nvidia, OpenAI e Microsoft se unem para conectar uso de agentes de IA",
+      "summary": "Quatro empresas ligadas com inteligência artificial (IA) confirmaram nesta segunda-feira (7) um acordo de cooperação envolvendo agentes de IA . A aliança envolve o…",
+      "image": "https://www.estadao.com.br/resizer/v2/UZ3OODB7DBNSLGRHX7D253Y3D4.jpg?quality=80&amp;auth=2d04281a061d7e31e223e9f13f0d9bc6e267b87c407919530a63365fa6e1a8af&amp;width=1150",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/nvidia-openai-e-microsoft-se-unem-para-conectar-uso-de-agentes-de-ia/",
       "source": "Novidades do TecMundo",
-      "published": 1796685300000
+      "published": 1796731200000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Por que GTA 6 roda a 30 FPS, mesmo no PS5 Pro: a conta de 33 milissegundos da Rockstar",
+      "summary": "A simulação do jogo pesa tanto na CPU que nem o PS5 Pro, com processador só um pouco melhor que o do PS5 base, consegue rodar a 40 ou 60 FPS, explicam executivos da…",
+      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/11/1-Rockstar-Divulgao-1024x576.png",
+      "link": "https://olhardigital.com.br/2026/12/08/games-e-consoles/gta-6-30-fps-ps5-pro-rockstar-explica/",
+      "source": "Olhar Digital",
+      "published": 1796731200000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Hora de renovar a sala: veja uma seleção de Smart TVs 4K em promoção na Amazon",
+      "summary": "Se você está pensando em trocar a televisão da sala ou montar um setup mais moderno, este é um bom momento para pesquisar. A Amazon reúne algumas opções interessantes de…",
+      "image": "https://m.media-amazon.com/images/I/51+6nVtNtsL._SL500_.jpg",
+      "link": "https://olhardigital.com.br/2026/12/08/reviews/hora-de-renovar-a-sala-veja-uma-selecao-de-smart-tvs-4k-em-promocao-na-amazon-5/",
+      "source": "Olhar Digital",
+      "published": 1796730800000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Inmet alerta para chuva frequente e tempo severo no Sul até domingo",
+      "summary": "Inmet prevê chuva em áreas do Paraná, de Santa Catarina e do Rio Grande do Sul, com avisos de tempestade para terça e quarta-feira O post Inmet alerta para chuva…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/09/iStock-2269106194-1024x683.jpg",
+      "link": "https://olhardigital.com.br/2026/12/08/ciencia-e-espaco/inmet-alerta-para-chuva-frequente-e-tempo-severo-no-sul-ate-domingo/",
+      "source": "Olhar Digital",
+      "published": 1796729744000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Carlinhos Brown pede anulação da marca Mano Brown e alega conflito de nomes artísticos",
-      "summary": "Carlinhos Brown e Mano Brown Divulgação O cantor Carlinhos Brown entrou com um processo administrativo no Instituto Nacional da Propriedade Industrial (INPI) pedindo a…",
-      "image": "https://s2-g1.glbimg.com/OIeCyZKwLVdfi-fP4DoHM379Cgw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/3/p3P6fxT9Cn2gVLau9gfA/fotos-g1-1920-x-1080-px-12-.png",
-      "link": "https://g1.globo.com/pop-arte/noticia/2026/12/07/carlinhos-brown-pede-anulacao-da-marca-mano-brown-e-alega-conflito-de-nomes-artisticos.ghtml",
+      "title": "Cheia de rio afeta abastecimento de água, suspende aulas e mantém terminal fechado em Lençóis Paulista",
+      "summary": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em 4 unidades de ensino Os impactos das fortes chuvas e do transbordamento do Rio Lençóis continuam…",
+      "image": "https://s2-g1.glbimg.com/uX7gKnvsN6A5ZV2WTMcindFPurg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/B/IauRIKSG21sXIlUA5QzQ/novo-projeto-2026-12-08t082639.488.png",
+      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/cheia-de-rio-afeta-abastecimento-de-agua-suspende-aulas-e-mantem-terminal-fechado-em-lencois-paulista.ghtml",
       "source": "g1",
-      "published": 1796690805000
+      "published": 1796733196000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Resultados das Loterias Caixa",
-      "summary": "Resultados das Loterias Caixa O g1 transmite todos os sorteios das Loterias Caixa de domingo a segunda. Favorite esta página e acompanhe todos os sorteios.. Os sorteios…",
-      "image": "https://s2-g1.glbimg.com/TYUj5G-ZAz5mYqN0uQwgnihJsmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/O/HbhSAMTXWWGVQevkl8bQ/captura-de-tela-2026-06-25-205539.png",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+      "title": "Uepa arrecada brinquedos, alimentos e roupas para campanhas de Natal no Pará; veja como doar",
+      "summary": "Uepa promove campanhas solidárias de Natal em Belém, Tucuruí e Castanhal Divulgação A Universidade do Estado do Pará (Uepa) realiza campanhas de arrecadação de Natal em…",
+      "image": "https://s2-g1.glbimg.com/SCfOF7bgTHWSvEKoFb3LYFDnRAY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/G/UAKbKGRR21sOBAqyL9Cw/20261207212808-gc00080997-f00327718.webp",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/08/uepa-arrecada-brinquedos-alimentos-e-roupas-para-campanhas-de-natal-no-para-veja-como-doar.ghtml",
       "source": "g1",
-      "published": 1796690602000
+      "published": 1796733173000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Marcelo Ramos é submetido a procedimento médico no coração após check-up detectar problema",
-      "summary": "Marcelo Ramos é submetido a angioplastia após check-up detectar problema cardíaco. Reprodução/Redes Sociais Marcelo Ramos passou por uma angioplastia, procedimento…",
-      "image": "https://s2-g1.glbimg.com/H22HADrVs44lJ4srnlY1jGmP7hI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/M/SCZhzrQSAEcosLARrS2w/marcelo-ramos.jpg",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/07/marcelo-ramos-e-submetido-a-procedimento-medico-no-coracao-apos-check-up-detectar-problema.ghtml",
+      "title": "Petrópolis recebe reforço de vacinas contra Covid-19 após registro de aumento no número de casos",
+      "summary": "Vacina contra a Covid-19 está disponível em postos de saúde de Petrópolis: veja a lista Divulgação A cidade de Petrópolis, na Região Serrana do Rio, recebeu 3.600 doses…",
+      "image": "https://s2-g1.glbimg.com/UgZyIGeB2Teu-glTLITcZahIYYg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/X/NaMpKgRIKZwOXqAgnZjQ/vacina-covid.jpg",
+      "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/08/petropolis-recebe-reforco-de-vacinas-contra-covid-19-apos-registro-de-aumento-no-numero-de-casos.ghtml",
       "source": "g1",
-      "published": 1796690598000
+      "published": 1796733129000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Gadi Eisenkot constrói aliança entre políticos que concordam que Benjamin Netanyahu não deve governar Israel",
-      "summary": "Líder da oposição israelense pede que o Parlamento vote para decidir se aprova o novo governo Em Israel, o líder da oposição Gadi Eisenkot formalizou o pedido para que o…",
-      "image": "https://s2-g1.glbimg.com/99sTjeLGARXhLc93-mDVCOwAtjk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/f/NlR3cWRzABet0Qgd988A/videoframe-6013155.png",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/gadi-eisenkot-constroi-alianca-entre-politicos-que-concordam-que-benjamin-netanyahu-nao-deve-governar-israel.ghtml",
-      "source": "g1",
-      "published": 1796690513000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Governador de Alagoas ganha vaga no Tribunal de Contas em tramitação a jato após renúncia",
-      "summary": "Um dia depois de renunciar ao cargo, o agora ex-governador de Alagoas Paulo Dantas ( MDB ) foi aprovado nesta segunda-feira (7) para uma vaga no TCE (Tribunal de Contas…",
+      "title": "Trump ameaça suspender ajuda à Ucrânia em caso de paralisação de contas do governo",
+      "summary": "O presidente Donald Trump pressionou novamente o Congresso nesta segunda-feira (7), a poucos dias do prazo para aprovar o financiamento do governo , ameaçando suspender…",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governador-de-alagoas-ganha-vaga-no-tribunal-de-contas-em-tramitacao-a-jato-apos-renuncia.shtml",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-ameaca-suspender-ajuda-a-ucrania-em-caso-de-paralisacao-de-contas-do-governo.shtml",
       "source": "Folha de S.Paulo",
-      "published": 1796690400000
+      "published": 1796733120000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Mulher é resgatada de cárcere privado após ser agredida e ameaçada de morte por foragido preso em SC",
+      "summary": "Mulher agredida e ameaçada de morte é resgatada de cárcere privado e foragido por estupro é preso em SC Polícia Civil/Divulgação Uma mulher de 25 anos foi resgatada após…",
+      "image": "https://s2-g1.glbimg.com/8r-YxW2zaa_BzH99YpClfS98_V8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/l/TbSPJUQom747AnUn543A/whatsapp-image-2026-12-08-at-08.07.13.jpeg",
+      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/08/mulher-resgatada-carcere-privado-agredida-ameacada-foragido-ponte-alta.ghtml",
+      "source": "g1",
+      "published": 1796733075000
     }
   ]
 }
