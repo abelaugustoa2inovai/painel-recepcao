@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-09T00:26:46.954Z",
+  "updatedAt": "2026-12-09T13:57:03.019Z",
   "count": 25,
   "items": [
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Entre o altar e os pedais, padre do interior de SP percorre até 30 km: 'É biketerapia'",
+      "summary": "Padre divide rotina entre ciclismo, academia e igreja Foi por recomendação médica em 2018 que o ciclismo entrou na vida de José Eduardo Andreazzi, 57 anos, dividindo…",
+      "image": "https://s2-g1.glbimg.com/XTvqVl13_TeoY8yBgAIZ0yOQdbQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/N/d7NdhJT8Wv3zNGWb7MJg/formato-padrao-imagens-g1-10-.png",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/09/entre-o-altar-e-os-pedais-padre-do-noroeste-de-sp-percorre-ate-30-km-e-biketerapia.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1796812420000
+    },
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
@@ -43,214 +53,204 @@
       "published": 1796749733000
     },
     {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Estudante de 17 anos morre após passar mal em academia no interior de SP",
-      "summary": "Família autoriza doação de órgãos de estudante de 17 anos morto após mal súbito Um estudante de 17 anos morreu na noite deste domingo (6) após passar mal em uma academia…",
-      "image": "https://s2-g1.glbimg.com/IGZ6Gj02UMaXTS7Eehp49wRSSI4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/6/aks6uwQfAhs0Spg59QBQ/g1-47-.jpg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/08/estudante-morre-apos-passar-mal-em-academia-no-interior-de-sp.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1796741952000
-    },
-    {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Dia de Sorte: confira o resultado do concurso 1367 sorteado nesta terça (8)",
-      "summary": "Loteria Dia de Sorte, da Caixa Econômica (Foto: Divulgação) \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1367-sorteado-nesta-terca-8/",
+      "title": "Taxas do Tesouro caem após duas altas seguidas, à espera de Copom e Fed",
+      "summary": "O presidente do Banco Central do Brasil, Gabriel Galipolo, participa de uma entrevista coletiva na sede do Banco Central do Brasil em Brasília, Brasil, em 27 de março de…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/galipolo01.png?fit=300%2C191&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-09122026/",
       "source": "InfoMoney",
-      "published": 1796775419000
+      "published": 1796824610000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Lotofácil hoje, concurso 3849: confira o resultado sorteado neste terça (8)",
-      "summary": "Lotofácil da Independência é um sorteio especial da Lotofácil, realizado em setembro. Foto: Marcelo Camargo/Agência Brasil \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/sorteio-lotofacil.webp?fit=300%2C225&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3849-confira-o-resultado-sorteado-neste-terca-8/",
+      "title": "Quem era Marcos Abrahão, prefeito executado a tiros no Rio de Janeiro",
+      "summary": "Marcos Abrahão, prefeito de Rio Bonito (RJ), foi morto na manhã desta quarta-feira (9). Foto: Reprodução/Redes sociais \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Marcos-Abrahao.jpg?fit=300%2C169&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/politica/quem-era-marcos-abrahao-prefeito-executado-a-tiros-no-rio-de-janeiro/",
       "source": "InfoMoney",
-      "published": 1796775254000
+      "published": 1796824560000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Quina hoje, concurso 7181: confira o resultado sorteado nesta terça (8)",
-      "summary": "(Foto: Marcello Casal jr/Agência Brasil) \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/06/sao_joao_quina_loterias2506219977.webp?fit=300%2C225&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7181-confira-o-resultado-sorteado-nesta-terca-8/",
+      "title": "Produção de veículos cai 9,8% em novembro, mas vendas aumentam, diz Anfavea",
+      "summary": "Fábrica da montadora GWM em Iracemópolis &#8211; 27/04/2023 (Foto: REUTERS/Carla Carniel) \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/02/2025-02-26T112529Z_1_LYNXNPEL1P0DX_RTROPTP_4_MACRO-CONFIANCA-INDUSTRIA.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/economia/producao-de-veiculos-cai-98-em-novembro-mas-vendas-aumentam-diz-anfavea/",
       "source": "InfoMoney",
-      "published": 1796774770000
+      "published": 1796824500000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Mega-Sena hoje, concurso 3096: confira o resultado sorteado nesta terça-feira (8)",
-      "summary": "Foto: Marcello Casal JrAgência Brasil \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/megasena.webp?fit=1170%2C700&quality=70&strip=all\" />O…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/megasena.webp?fit=300%2C179&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3096-confira-o-resultado-sorteado-nesta-terca-feira-8/",
+      "title": "Ao contrário da Terra, habitabilidade em Vênus pode ter sido de curta duração",
+      "summary": "O planeta Vênus visto do espaço. Foto: Nasa \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/venus-mariner-10-pia23791-fig2-16x9-1.jpg?fit=300%2C169&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mundo/ao-contrario-da-terra-habitabilidade-em-venus-pode-ter-sido-de-curta-duracao/",
       "source": "InfoMoney",
-      "published": 1796774574000
+      "published": 1796824055000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Governo conclui Portal Único para simplificar comércio exterior",
-      "summary": "Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital…",
+      "title": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
+      "summary": "O ministro da Secretaria Geral da Presidência da República, Guilherme Boulos, defendeu nesta quarta-feira (9) o pacote de ajuste fiscal apresentado pelo governo federal.…",
       "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal",
       "source": "Feed Editoria",
-      "published": 1796774160000
+      "published": 1796823900000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Alcaraz deseja boa recuperação a João Fonseca e projeta volta em grande forma",
-      "summary": "Alcaraz deseja boa recuperação a João Fonseca e projeta retorno em grande forma em 2027 O post Alcaraz deseja boa recuperação a João Fonseca e projeta volta em grande…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/joao-fonseca-e-carlos-alcaraz-em-exibicao-em-miami-1765292724962_v2_450x450.jpg.webp",
-      "link": "https://www.gazetaesportiva.com/mais-esportes/tenis/alcaraz-deseja-boa-recuperacao-a-joao-fonseca-e-projeta-volta-em-grande-forma/",
+      "title": "Lateral do Arsenal, Ezri Konsa está a gostar da concorrência com William Saliba",
+      "summary": "Lateral do Arsenal, Ezri Konsa está a gostar da concorrência com William Saliba O post Lateral do Arsenal, Ezri Konsa está a gostar da concorrência com William Saliba…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/Ezri-Kons.webp",
+      "link": "https://www.gazetaesportiva.com/times/arsenal/lateral-do-arsenal-ezri-konsa-esta-a-gostar-da-concorrencia-com-william-saliba/",
       "source": "Gazeta Esportiva",
-      "published": 1796775840000
+      "published": 1796824106000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Com risco de queda, Corinthians amarga déficit de R$ 392,2 milhões até outubro",
-      "summary": "Com risco de queda, Corinthians amarga déficit de R$ 392,2 milhões até outubro O post Com risco de queda, Corinthians amarga déficit de R$ 392,2 milhões até outubro…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/Foto-Mauro-HoritaAg.-Paulistao.webp",
-      "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-deficit-392-milhoes-balancete-2026/",
+      "title": "Christian Eriksen anuncia fim da carreira seis meses após desmaio em amistoso",
+      "summary": "Christian Eriksen anuncia fim da carreira seis meses após desmaio em amistoso O post Christian Eriksen anuncia fim da carreira seis meses após desmaio em amistoso…",
+      "image": "https://static.gazetaesportiva.com/uploads/imagem/2022/02/09/000_9XL27F-scaled.jpg",
+      "link": "https://www.gazetaesportiva.com/times/dinamarca/christian-eriksen-anuncia-aposentadoria-aos-34-anos/",
       "source": "Gazeta Esportiva",
-      "published": 1796773570000
+      "published": 1796822512000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Técnico do Toluca vê Palmeiras como favorito e critica calendário do Mundial",
-      "summary": "Técnico do Toluca vê Palmeiras como favorito e critica calendário do Mundial O post Técnico do Toluca vê Palmeiras como favorito e critica calendário do Mundial apareceu…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9M79VA__v1__HighRes__FblMexCruzAzulToluca-1.webp",
-      "link": "https://www.gazetaesportiva.com/times/palmeiras/mohamed-aponta-palmeiras-como-favorito-e-critica-calendario-do-intercontinental/",
+      "title": "Supremo Tribunal da Espanha confirma absolvição definitiva de Daniel Alves da acusação de estupro",
+      "summary": "Daniel Alves é absolvido da acusação de estupro em caráter definitivo O post Supremo Tribunal da Espanha confirma absolvição definitiva de Daniel Alves da acusação de…",
+      "image": "https://static.gazetaesportiva.com/uploads/2025/04/000_38A34G2.webp",
+      "link": "https://www.gazetaesportiva.com/times/sao-paulo/supremo-tribunal-da-espanha-confirma-absolvicao-definitiva-de-daniel-alves-da-acusacao-de-estupro/",
       "source": "Gazeta Esportiva",
-      "published": 1796771278000
+      "published": 1796821972000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Liverpool x Porto: veja as prováveis escalações e onde assistir ao jogo da Liga dos Campeões",
-      "summary": "Liverpool e Porto se enfrentam nesta quarta-feira, às 17h (de Brasília), em Anfield, pela sexta rodada da Liga dos Campeões. Confira onde assistir, as prováveis…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261122__D8B28JK__v1__HighRes__FblEngPrLiverpoolManUtd.webp",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/liverpool-x-porto-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-da-liga-dos-campeoes/",
+      "title": "Por dentro da vitória mágica do River Plate por 6 a 1 sobre o Independiente",
+      "summary": "Por dentro da vitória mágica do River Plate por 6 a 1 sobre o Independiente O post Por dentro da vitória mágica do River Plate por 6 a 1 sobre o Independiente apareceu…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/or-den.webp",
+      "link": "https://www.gazetaesportiva.com/times/river-plate/por-dentro-da-vitoria-magica-do-river-plate-por-6-a-1-sobre-o-independiente/",
       "source": "Gazeta Esportiva",
-      "published": 1796770851000
+      "published": 1796820491000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "PSV x Atlético de Madrid: veja prováveis escalações e onde assistir ao duelo pela Champions",
-      "summary": "PSV x Atlético de Madrid: veja prováveis escalações e onde assistir ao duelo pela Champions O post PSV x Atlético de Madrid: veja prováveis escalações e onde assistir ao…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NV23W__v1__HighRes__FblEspLigaAtleticoRealBetis.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/champions-league/psv-x-atletico-de-madrid-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo-pela-champions/",
+      "title": "Destaque do Fluminense, Martinelli desperta interesse de equipes da Inglaterra e Itália",
+      "summary": "Destaque do Fluminense, Martinelli desperta interesse de equipes da Inglaterra e Itália O post Destaque do Fluminense, Martinelli desperta interesse de equipes da…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/04/HFVllNJWkAAKtU0.webp",
+      "link": "https://www.gazetaesportiva.com/times/fluminense/martinelli-fluminense-interesse-cinco-clubes-europeus/",
       "source": "Gazeta Esportiva",
-      "published": 1796770841000
+      "published": 1796819715000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "BBC consegue instruções para fabricar bomba usando Grok e Gemini",
-      "summary": "Especialistas licenciados seguiram as orientações dos chatbots, construíram um artefato e o detonaram em um local controlado O post BBC consegue instruções para fabricar…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/09/Destaque-IA-do-mal-1024x576.jpg",
-      "link": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/bbc-consegue-instrucoes-para-fabricar-bomba-usando-grok-e-gemini/",
-      "source": "Olhar Digital",
-      "published": 1796773924000
+      "title": "Após fim da mídia física de PlayStation, Sony dá prazo para publishers encomendarem discos",
+      "summary": "A Sony estabeleceu uma data limite para que suas publishers façam os últimos pedidos de discos físicos de jogos para PS4 e PS5. Em comunicado enviado às editoras, a…",
+      "image": "https://www.estadao.com.br/resizer/v2/XTQX7T7WZROERMIVTBJBEUJCTM.jpg?quality=80&amp;auth=d07e2bcb3a2e1eed07d00265d8c0a5077d9cf3e006306c16d6792a206d3e01b6&amp;width=710",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/apos-fim-da-midia-fisica-de-playstation-sony-da-prazo-para-publishers-encomendarem-discos/",
+      "source": "Novidades do TecMundo",
+      "published": 1796822100000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Resultado da Mega-Sena de hoje: veja números e ganhadores do concurso 3096 (terça, 08/12)",
-      "summary": "O sorteio de R$ 3 milhões do concurso 3096 é realizado em São Paulo. Além dos seis números premiados, confira como resgatar seu prêmio! O post Resultado da Mega-Sena de…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/08/internet-e-redes-sociais/resultado-da-mega-sena-de-hoje-veja-numeros-e-ganhadores-do-concurso-3096-terca-08-12/",
-      "source": "Olhar Digital",
-      "published": 1796773200000
+      "title": "Meta traz Instagram para TVs ao Brasil",
+      "summary": "A Meta anunciou a chegada do Instagram para TV ao Brasil nesta terça-feira (8). A expansão do aplicativo permitirá que os usuários brasileiros assistam aos Reels,…",
+      "image": "https://www.estadao.com.br/resizer/v2/OANDZRM25RGRXGE3FO2NH6M7B4.png?quality=80&amp;auth=cef5cd0f3df99cdcf29f73c5214d0c97bddb9ceca22ccf5e34e5ac8f520434bd&amp;width=710",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/meta-traz-instagram-para-tvs-ao-brasil/",
+      "source": "Novidades do TecMundo",
+      "published": 1796821200000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3849 (terça, 08/12)",
-      "summary": "O sorteio do concurso 3849 da Lotofácil acontece na noite desta terça-feira (8), às 21h. O prêmio está estimado em R$ 2 milhões O post Resultado da Lotofácil de hoje:…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/08/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3849-terca-08-12/",
+      "title": "Phantom Blade Zero: conheça o RPG chinês que disputa o Jogo do Ano no TGA 2026",
+      "summary": "Com cinco indicações ao The Game Awards, jogo da S-Game combina artes marciais chinesas, fantasia sombria e combate frenético, reforçando a presença da China na…",
+      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Phantom-Blade-Zero-Playstation-1-1024x576.jpg",
+      "link": "https://olhardigital.com.br/2026/12/09/games-e-consoles/phantom-blade-zero-indicacoes-the-game-awards-2026/",
       "source": "Olhar Digital",
-      "published": 1796773200000
+      "published": 1796821200000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7181 (terça, 08/12)",
-      "summary": "O sorteio de R$ 6,1 milhões do concurso 7181 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio O post Resultado da Quina de…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/08/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7181-terca-08-12/",
+      "title": "Multi Ultra UB261 vs. ASUS Vivobook Go 15: o duelo dos notebooks básicos para estudo e trabalho",
+      "summary": "Para quem procura um computador portátil acessível para tarefas do dia a dia — como navegar na internet, assistir a aulas online e editar documentos no Pacote Office —…",
+      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Multi-Ultra-UB261-vs.-ASUS-Vivobook-Go-15-1.jpg",
+      "link": "https://olhardigital.com.br/2026/12/09/reviews/multi-ultra-ub261-vs-asus-vivobook-go-15/",
       "source": "Olhar Digital",
-      "published": 1796773200000
+      "published": 1796820495000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Morre fotógrafo que criou o famoso papel de parede do Windows XP",
-      "summary": "Profissional morreu em 17 de novembro, nos EUA, após uma breve batalha contra o câncer O post Morre fotógrafo que criou o famoso papel de parede do Windows XP apareceu…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/chuck_o_rear.jpg",
-      "link": "https://olhardigital.com.br/2026/12/08/internet-e-redes-sociais/morre-fotografo-que-criou-o-famoso-papel-de-parede-do-windows-xp/",
-      "source": "Olhar Digital",
-      "published": 1796772574000
+      "title": "Cesta de Natal em promoção",
+      "summary": "As cestas de Natal podem ser um presente tradicional para amigos, colegas de trabalho e familiares ou uma opção para facilitar a ceia, com volume de buscas expressivo…",
+      "image": "https://www.estadao.com.br/resizer/v2/HO3OGVMZFNGLBEEHKIKCOQCJN4.jpg?quality=80&amp;auth=d227359b6f9b677ba8299b1eed4bd817c5631998a5064d3a6d77ade9de1b818e&amp;width=710",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/cesta-de-natal-em-promocao/",
+      "source": "Novidades do TecMundo",
+      "published": 1796820480000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Avião decola com capô do motor aberto e assusta passageiros em Campinas (SP)",
-      "summary": "Um avião retornou ao aeroporto de Viracopos, em Campinas (SP), pouco após decolar depois de passageiros notarem que o motor de uma das asas estava com problemas na peça…",
+      "title": "Criança de 8 anos encontrada sozinha e sem documentos em ônibus na Bahia é devolvida para a família",
+      "summary": "Menina de 8 anos que viajava sozinha em ônibus interestadual é resgatada pela PRF na Bahia PRF A criança de oito anos que foi encontrada sozinha e sem documentos dentro…",
+      "image": "https://s2-g1.glbimg.com/AywaeRIoXX4q_SGyVSeE2d3KCdY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/f/QuOAjTTEmuXNTKE2B8Ig/whatsapp-image-2026-12-07-at-09.34.45.jpg",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/crianca-encontrada-sozinha-em-onibus-na-bahia-e-devolvida-para-a-familia.ghtml",
+      "source": "g1",
+      "published": 1796824570000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Superformatos: placas grandes no piso, na parede e na bancada",
+      "summary": "O que são os superformatos São placas de porcelanato bem maiores que as peças comuns. A Roca Cerâmica tem chapas de 160x160 cm e 160x320 cm, que podem cobrir uma parede…",
+      "image": "https://s2-g1.glbimg.com/s0eJ2_g7rWCqHE5bguhIloNNebw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/I/ilbnq6QbmAgerCNKJlVw/ep38-imagem-materia-1400x788.jpg",
+      "link": "https://g1.globo.com/pr/parana/especial-publicitario/panorama/guia-da-construcao-panorama/noticia/2026/12/09/superformatos-placas-grandes-no-piso-na-parede-e-na-bancada.ghtml",
+      "source": "g1",
+      "published": 1796824506000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Prefeitura e Ministério Público assinam termo que define novas regras para altura de prédios na Orla de João Pessoa",
+      "summary": "Prédios na orla de João Pessoa, PB Divulgação/PBTur O Ministério Público da Paraíba (MPPB) e a Prefeitura de João Pessoa assinaram, nesta quarta-feira (9), um Termo de…",
+      "image": "https://s2-g1.glbimg.com/wo0hZ6-B6bMxE24nX4Kwh7AzCls=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/l/b0rdZ9Q8WDjtyxTWFyvQ/predios-orla-joaopessoapb.jpg",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/prefeitura-e-ministerio-publico-assinam-termo-que-define-novas-regras-para-altura-de-predios-na-orla-de-joao-pessoa.ghtml",
+      "source": "g1",
+      "published": 1796824496000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Djokovic disputará seu 22º Aberto da Austrália, um recorde na Era Aberta",
+      "summary": "Novak Djokovic , dez vezes campeão do Aberto da Austrália , apareceu nesta quarta-feira (9) na lista de inscritos para disputar, em janeiro, sua 22ª chave principal do…",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/aviao-decola-com-capo-do-motor-aberto-e-assusta-passageiros-em-campinas-sp.shtml",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/djokovic-disputara-seu-22o-aberto-da-australia-um-recorde-na-era-aberta.shtml",
       "source": "Folha de S.Paulo",
-      "published": 1796775720000
+      "published": 1796824380000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Homem é preso suspeito de estuprar sobrinha da companheira em Belém",
-      "summary": "Suspeito de estupro é preso em flagrante em Belém. Divulgação Um homem foi preso em flagrante, nesta segunda-feira (7), suspeito de estuprar a sobrinha de sua…",
-      "image": "https://s2-g1.glbimg.com/vxtced3u4ZbQ6vfDwrrE4ZBtMIw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/E/NPbvkHSpy5SA7JGvc3hA/prisao-flagrante.jpg",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/08/homem-e-preso-suspeito-de-estuprar-sobrinha-da-companheira-em-belem.ghtml",
+      "title": "Assista ao EPTV1",
+      "summary": "Assista ao EPTV1 Acompanhe as notícias desta quarta-feira (9).",
+      "image": "https://s2-g1.glbimg.com/k7wZiPzBi-9kR_ZPsmxuNhVg_vY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/R/Y/fCi2VOQW6Q3ijDF0KB2w/still0418-00003.jpg",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
       "source": "g1",
-      "published": 1796775541000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "IA ajuda resolver problema matemático com mais de 150 anos sem resposta; descoberta choca quem trabalha com cálculos",
-      "summary": "IA resolve problema matemático que ficou mais de 150 anos sem solução O presidente da Microsoft afirmou que os modelos de inteligência artificial podem promover avanços…",
-      "image": "https://s2-g1.glbimg.com/vfWbdXFAdXN7ilxBpf6PWGhfh0w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/8/DHYAUnTMynamnXBWWz9Q/globo-canal-4-20261208-2000-frame-79120.jpeg",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/ia-ajuda-resolver-problema-matematico-com-mais-de-150-anos-sem-resposta-descoberta-choca-quem-trabalha-com-calculos.ghtml",
-      "source": "g1",
-      "published": 1796775541000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Alemanha elege primeiro governador de extrema direita desde a Segunda Guerra Mundial",
-      "summary": "Estado alemão terá primeiro governo de extrema-direita desde a Segunda Guerra Pela primeira vez desde o fim da Segunda Guerra Mundial, um partido de extrema direita…",
-      "image": "https://s2-g1.glbimg.com/F1eCb48rPa7W98fByH15dI_7K0U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/i/cgAYvRQ9mPimzBDRC4CA/globo-canal-4-20261208-2000-frame-71332.jpeg",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/alemanha-elege-primeiro-governador-de-extrema-direita-desde-a-segunda-guerra-mundial.ghtml",
-      "source": "g1",
-      "published": 1796774739000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Desenvolvedor de Tefé cria jogo online para apresentar trabalho de 42 cientistas da Amazônia",
-      "summary": "Plataforma inclui um ranking de jogadores com maior quantidade de pontos. Divulgação/Instituto Mamirauá Um jogo de perguntas e respostas criado por um jovem de Tefé, no…",
-      "image": "https://s2-g1.glbimg.com/0jOHsem8hbqDZ_fjMKhS3U5vw-0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/M/C8fXgfSNis8oOJu96YSQ/ranking.jpeg",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/08/desenvolvedor-de-tefe-cria-jogo-online-para-apresentar-trabalho-de-42-cientistas-da-amazonia.ghtml",
-      "source": "g1",
-      "published": 1796774577000
+      "published": 1796824337000
     }
   ]
 }
