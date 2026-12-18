@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-17T20:10:43.960Z",
+  "updatedAt": "2026-12-18T01:05:25.816Z",
   "count": 25,
   "items": [
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Nova fase de operação contra rifas falsas em nome da Santa Casa cumpre mandados em Araçatuba",
+      "summary": "Polícia faz nova fase de operação contra golpe que usava nome da Santa Casa de Araçatuba A Polícia Civil cumpriu cinco mandados de busca e apreensão na manhã desta…",
+      "image": "https://s2-g1.glbimg.com/75zZftgCC_Ou_nUtNspnuFnf-r4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/l/fPFbwzSDC46dcDGQyavg/sta-casa.jpg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/17/nova-fase-de-operacao-contra-rifas-falsas-em-nome-da-santa-casa-cumpre-mandados-em-aracatuba.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1797545782000
+    },
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Operação da Polícia Civil de Rio Preto contra 'golpe do falso presente' prende dois em SP",
+      "summary": "Delegacia de Polícia Civil de São José do Rio Preto (SP) Google Street View/Reprodução A Polícia Civil de São José do Rio Preto (SP) deflagrou nesta quinta-feira (17) a…",
+      "image": "https://s2-g1.glbimg.com/RzWwwE91mdIpnBQ9ngvsg5fyIsk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/h/wnFFe0TmKSO08vmkkrrg/rp.jpg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/17/operacao-da-policia-civil-de-rio-preto-contra-golpe-do-falso-presente-prende-dois-em-sp.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1797539915000
+    },
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
@@ -33,224 +53,204 @@
       "published": 1797510853000
     },
     {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Polícia mira suspeitos de descartar cães e gatos mortos, sem pele e cabeça em sacos plásticos em avenida",
-      "summary": "Dupla é flagrada descartando cães e gatos mortos, sem pele e cabeça em Rio Preto A Polícia Civil cumpriu, na manhã desta quinta-feira (17), dois mandados de busca e…",
-      "image": "https://s2-g1.glbimg.com/2rOyRXtl2V6f_U6zhFlMk1w1wuo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/B/emeKGpSAGRexDevI3U5w/g1-2026-12-17t073750.877.jpg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/17/operacao-descarte-de-animais-mortos.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1797505495000
-    },
-    {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Menino que morreu afogado é homenageado com aplausos em hospital após família doar órgãos",
-      "summary": "Menino é aplaudido em hospital de Rio Preto após família autorizar doação de órgãos Perder um filho aos dois anos de idade exige força e coragem para enfrentar o período…",
-      "image": "https://s2-g1.glbimg.com/yJipZUTWaXR_Ux13pVZbLP2jack=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/A/SjhmMXTl20uh1hzBncgA/design-sem-nome-2026-12-16t165514.386.jpg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/17/menino-que-morreu-afogado-e-aplaudido-em-hospital-apos-familia-doar-orgaos-corredor-de-homenagem.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1797502883000
-    },
-    {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Dallagnol é diplomado pelo TRE-PR enquanto TSE ainda julga candidatura",
-      "summary": "Lula Marques/Agência Brasil \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/deltan-dallagnol.jpg?fit=1170%2C700&quality=70&strip=all\" />Corte…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/deltan-dallagnol.jpg?fit=300%2C179&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/politica/dallagnol-e-diplomado-pelo-tre-pr-enquanto-tse-ainda-julga-candidatura/",
+      "title": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
+      "summary": "Estátua da Justiça em frente ao edifício-sede do Supremo Tribunal Federal (STF) (Foto: Marcello Casal Jr./Agência Brasil) \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2024/02/justica-stf.png?fit=300%2C179&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
       "source": "InfoMoney",
-      "published": 1797537958000
+      "published": 1797555682000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "STF tem maioria para aprovar súmula contra pautas-bomba do Congresso",
-      "summary": "Estátua da Justiça em frente à sede do STF em Brasília 09/06/2017 REUTERS/Ueslei Marcelino \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-12T143253Z_1_LYNXNPEL8B0NG_RTROPTP_4_POLITICA-JULGAMENTO-BOLSONARO-ATA.jpg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/mercados/stf-tem-maioria-para-aprovar-sumula-contra-pautas-bomba-do-congresso/",
+      "title": "Congresso derruba veto a lei que flexibiliza CLT para contratação de jovens",
+      "summary": "Plenário da Câmara dos Deputados durante sessão conjunta do Congresso Nacional para analisar o Projeto de Lei de Diretrizes Orçamentárias (PLDO) e o Projeto da Lei…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/55714648443_bf6344f81b_z.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/politica/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens/",
       "source": "InfoMoney",
-      "published": 1797537841000
+      "published": 1797555492000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes",
-      "summary": "Sem concorrentes, a Inframerica foi a empresa vencedora do leilão de repactuação do contrato de concessão do Aeroporto Internacional de Brasília. A seleção foi realizada…",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
-      "source": "Feed Editoria",
-      "published": 1797537600000
-    },
-    {
-      "category": "mercado",
-      "categoryLabel": "Mercado",
-      "title": "Câmara aumenta verba de gabinete e amplia cota para pagar Airbnb e lugar VIP em avião",
-      "summary": "Foto: Kayo Magalhães/Câmara dos Deputados/Agência Brasil \"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Camara-dos-deputados.png?fit=300%2C178&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/politica/camara-aumenta-verba-de-gabinete-e-amplia-cota-para-pagar-airbnb-e-lugar-vip-em-aviao/",
+      "title": "Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional",
+      "summary": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB). Foto: CanalGov/Reprodução \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/12/0d9a8755_1.webp?fit=300%2C225&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/motta-marca-votacao-sobre-ia-para-sexta-e-diz-que-nao-ha-acordo-no-simples-nacional/",
       "source": "InfoMoney",
-      "published": 1797537343000
+      "published": 1797554931000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Congresso dos EUA derruba veto de Trump e aprova divulgação de arquivos de Epstein",
-      "summary": "O Capitólio dos Estados Unidos, em Washington, na quarta-feira, 23 de julho de 2025. Uma subcomissão da Câmara dos Representantes realizou uma audiência sobre melhorias…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/479344871.jpg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/mundo/congresso-dos-eua-derruba-veto-de-trump-e-aprova-divulgacao-de-arquivos-de-epstein/",
+      "title": "Fux cassa decisão do TSE e mantém diplomação de Deltan Dallagnol",
+      "summary": "O ministro do Supremo Tribunal Federal, Luiz Fux, participa de uma sessão durante a fase final do julgamento do ex-presidente Jair Bolsonaro, acusado de tramar um golpe…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-10T130107Z_435461820_RC20PGAR7IFM_RTRMADP_3_BRAZIL-BOLSONARO.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/politica/fux-cassa-decisao-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/",
       "source": "InfoMoney",
-      "published": 1797537244000
+      "published": 1797554613000
+    },
+    {
+      "category": "mercado",
+      "categoryLabel": "Mercado",
+      "title": "Dia de Sorte: confira o resultado do concurso 1375 sorteado nesta quinta-feira (17)",
+      "summary": "Loteria Dia de Sorte, da Caixa Econômica (Foto: Divulgação) \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1375-sorteado-nesta-quinta-feira-17/",
+      "source": "InfoMoney",
+      "published": 1797553221000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Jair Ventura celebra oportunidade e projeta trabalho no Internacional",
-      "summary": "Novo técnico do Colorado disse o que a torcida pode esperar de seu time e revelou que deve utilizar mais atletas da base. O post Jair Ventura celebra oportunidade e…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/ib9tvniv-1920Jair-Ventura.webp",
-      "link": "https://www.gazetaesportiva.com/times/internacional/jair-ventura-celebra-oportunidade-e-projeta-trabalho-no-internacional/",
+      "title": "NBB: Corinthians vence Botafogo, Flamengo supera Paulistano e União Corinthians bate São José",
+      "summary": "O Corinthians venceu o Botafogo e chegou à sétima vitória consecutiva no NBB. Flamengo e União Corinthians encerraram sequências negativas ao superarem Paulistano e São…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/flamengo.webp",
+      "link": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-corinthians-bate-sao-jose/",
       "source": "Gazeta Esportiva",
-      "published": 1797537700000
+      "published": 1797555629000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Seleção Brasileira Sub-20 é convocada para a disputa do Sul-Americano",
-      "summary": "Técnico Paulo Victor chama 23 jogadores para o torneio que será disputado na Colômbia. Apresentação será dia 4 de janeiro, na Granja Comary, em Teresópolis-RJ. O post…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/9btmyuq1-1920sul.webp",
-      "link": "https://www.gazetaesportiva.com/selecao-brasileira-de-futebol-sub-20/selecao-brasileira-sub-20-e-convocada-para-a-disputa-do-sul-americano/",
+      "title": "Netflix confirma compra dos direitos para os EUA das próximas duas Copas do Mundo",
+      "summary": "A Netflix adquiriu os direitos de transmissão das Copas do Mundo de 2030 e 2034 nos Estados Unidos. A plataforma exibirá todos os 104 jogos de cada edição. O post…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2EA3E6__v1__HighRes__FblQatWcFifaU172026EspItaPodium.webp",
+      "link": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo/netflix-confirma-compra-dos-direitos-para-os-eua-das-proximas-duas-copas-do-mundo/",
       "source": "Gazeta Esportiva",
-      "published": 1797537506000
+      "published": 1797552909000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Flamengo anuncia filme sobre origem do urubu como mascote; saiba detalhes",
-      "summary": "Flamengo anuncia filme sobre origem do urubu como mascote O post Flamengo anuncia filme sobre origem do urubu como mascote; saiba detalhes apareceu primeiro em Gazeta…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/11/WhatsApp-Image-2026-11-21-at-6.48.29-PM.webp",
-      "link": "https://www.gazetaesportiva.com/times/flamengo/flamengo-filme-urubu-jose-padilha/",
+      "title": "Everton goleia Fleetwood Town e enfrentará Manchester City na semifinal da Copa da Liga Inglesa",
+      "summary": "O Everton goleou o Fleetwood Town, da quarta divisão inglesa, por 4 a 0 e garantiu vaga na semifinal da Copa da Liga Inglesa, na qual enfrentará o Manchester City. O…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261217__E2VN66Z__v1__HighRes__776602349.webp",
+      "link": "https://www.gazetaesportiva.com/everton/everton-goleia-fleetwood-town-e-enfrentara-manchester-city-na-semifinal-da-copa-da-liga-inglesa/",
       "source": "Gazeta Esportiva",
-      "published": 1797536932000
+      "published": 1797549828000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Santos atrasa pagamentos ao elenco em meio a negociações por renovações",
-      "summary": "Santos atrasa salários em meio a negociações por renovações O post Santos atrasa pagamentos ao elenco em meio a negociações por renovações apareceu primeiro em Gazeta…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/55687213731_1d6eb22776_3k.webp",
-      "link": "https://www.gazetaesportiva.com/times/santos/santos-salarios-atrasados-renovacoes-2027/",
+      "title": "Monaco, de Filipe Luís, goleia e fecha fase de liga da Conference League como líder",
+      "summary": "Monaco, de Filipe Luís, goleia e fecha fase de liga da Conference League como líder O post Monaco, de Filipe Luís, goleia e fecha fase de liga da Conference League como…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2EB2LG__v1__HighRes__FblFraLigue1RennesMonaco.webp",
+      "link": "https://www.gazetaesportiva.com/times/monaco/monaco-de-filipe-luis-goleia-e-fecha-fase-de-liga-da-conference-league-como-lider/",
       "source": "Gazeta Esportiva",
-      "published": 1797536016000
+      "published": 1797549367000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Ian Todd, uma paixão pelo Sunderland que supera idade e distâncias",
-      "summary": "Ian Todd, uma paixão pelo Sunderland que supera idade e distâncias O post Ian Todd, uma paixão pelo Sunderland que supera idade e distâncias apareceu primeiro em Gazeta…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261217__D92837F__v1__HighRes__FblEngPrSunderlandTodd.webp",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/ian-todd-uma-paixao-pelo-sunderland-que-supera-idade-e-distancias/",
+      "title": "Endrick afirma que quer sair do Real Madrid: “Quero ter mais minutos”",
+      "summary": "Endrick afirma que quer sair do Real Madrid: “Quero ter mais minutos” O post Endrick afirma que quer sair do Real Madrid: “Quero ter mais minutos” apareceu primeiro em…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/08/IE2AQECWCJFHTP2UCLKM5CTCHM-1.webp",
+      "link": "https://www.gazetaesportiva.com/times/real-madrid/endrick-afirma-que-quer-sair-do-real-madrid-quero-ter-mais-minutos/",
       "source": "Gazeta Esportiva",
-      "published": 1797534108000
+      "published": 1797548969000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Nvidia: governo Trump prevê indiciamento de Alice Huang, mas Justiça desconhece acusação",
-      "summary": "Howard Lutnick afirmou que Alice Huang e o marido devem ser formalmente acusados em breve; procurador-geral dos EUA disse não ter conhecimento de uma denúncia iminente O…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/howard_lutnick-1024x683.jpg",
-      "link": "https://olhardigital.com.br/2026/12/17/pro/nvidia-governo-trump-preve-indiciamento-de-alice-huang-mas-justica-desconhece-acusacao/",
+      "title": "Saúde começa a distribuir vacina contra mpox e pede mais doses",
+      "summary": "Primeira remessa terá 13.120 unidades, destinadas a 18 estados O post Saúde começa a distribuir vacina contra mpox e pede mais doses apareceu primeiro em Olhar Digital .",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/02/mpox-1024x576.jpg",
+      "link": "https://olhardigital.com.br/2026/12/17/medicina-e-saude/saude-comeca-a-distribuir-vacina-contra-mpox-e-pede-mais-doses/",
       "source": "Olhar Digital",
-      "published": 1797536389000
+      "published": 1797551225000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "PL dos Mercados Digitais: o que muda na prática após a sanção?",
-      "summary": "O projeto amplia poderes do Cade sobre grandes plataformas, mas efeitos não são automáticos; entenda o que muda para você e para empresas O post PL dos Mercados…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/big-techs-1024x683.jpg",
-      "link": "https://olhardigital.com.br/2026/12/17/pro/entenda-o-que-muda-apos-sancao-do-pl-dos-mercados-digitais/",
+      "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7189 (quinta, 17/12)",
+      "summary": "O sorteio de R$ 19 milhões do concurso 7189 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio O post Resultado da Quina de…",
+      "image": "",
+      "link": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7189-quinta-17-12/",
       "source": "Olhar Digital",
-      "published": 1797535506000
+      "published": 1797550800000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Artemis 4: NASA avalia motor extra para chegar à Lua antes da China",
-      "summary": "Nasa avalia acoplar o motor Castor 30B como estágio extra na nave Orion para ampliar chances de pouso lunar antes da China na Artemis IV O post Artemis 4: NASA avalia…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/artemis-4-1024x778.jpg",
-      "link": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/artemis-4-nasa-avalia-motor-extra-para-chegar-a-lua-antes-da-china/",
+      "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3857 (quinta, 17/12)",
+      "summary": "O sorteio do concurso 3857 da Lotofácil acontece na noite desta quinta-feira (17), às 21h. O prêmio está estimado em R$ 2 milhões O post Resultado da Lotofácil de hoje:…",
+      "image": "",
+      "link": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3857-quinta-17-12/",
       "source": "Olhar Digital",
-      "published": 1797534704000
+      "published": 1797550800000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Electronic Arts integrará nova gigante saudita de games e entretenimento",
-      "summary": "Fundo de Investimento Público da Arábia Saudita anuncia criação da Savvy Entertainment, que reunirá Electronic Arts, Scopely e ESL FACEIT Group sob a liderança de Andrew…",
-      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/shutterstock_2686756239.jpg",
-      "link": "https://olhardigital.com.br/2026/12/17/games-e-consoles/electronic-arts-savvy-entertainment-arabia-saudita/",
+      "title": "Google passa a exigir login para mostrar resultados após 30 resultados",
+      "summary": "Desde quarta-feira (16), usuários sem login conseguem consultar as três primeiras páginas de uma busca, mas precisam entrar em uma conta Google para continuar O post…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/google-1-1024x683.jpg",
+      "link": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/google-passa-a-exigir-login-para-mostrar-resultados-apos-30-resultados/",
       "source": "Olhar Digital",
-      "published": 1797534000000
+      "published": 1797549132000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Google critica pressa do Congresso em aprovar regras para IA e big techs",
-      "summary": "Empresa afirma que votações aceleradas podem afastar investimentos, prejudicar pequenos negócios e colocar em risco acordos comerciais com mais de 170 veículos de…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/google-1024x683.jpg",
-      "link": "https://olhardigital.com.br/2026/12/17/pro/google-critica-pressa-do-congresso-em-aprovar-regras-para-ia-e-big-techs/",
+      "title": "Claude ganha tradução em tempo real e novos comandos de voz",
+      "summary": "Atualização amplia o número de idiomas compatíveis com o chatbot e permite que usuários ditem textos em diferentes aplicativos e executem tarefas por meio de comandos…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-1024x682.jpg",
+      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/claude-ganha-traducao-em-tempo-real-e-novos-comandos-de-voz/",
       "source": "Olhar Digital",
-      "published": 1797533781000
+      "published": 1797547026000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "VÍDEO mostra prefeito de MS andando de cueca em corredor de hotel antes de ser preso por importunação sexual contra funcionária",
-      "summary": "Prefeito de MS anda de cueca em corredor de hotel antes de ser preso por assédio Um vídeo obtido pela EPTV, afiliada da TV Globo, mostra o prefeito de Ivinhema (SP),…",
-      "image": "https://s2-g1.glbimg.com/N2zV1pwq4Vhjwc5xUI4rBSTD8v4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/A/MXTqhxQpSoB3Z8QqBZKA/area-1-31-.png",
-      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/video-mostra-prefeito-de-ms-andando-de-cueca-em-corredor-de-hotel-antes-de-ser-preso-por-importunacao-sexual-contra-funcionaria.ghtml",
+      "title": "Em comissão do Senado, secretário do Comércio dos EUA fala sobre escândalo de espionagem envolvendo chips da Nvidia",
+      "summary": "Secretário do Comércio dos Estados Unidos presta depoimento a senadores sobre escândalo de espionagem envolvendo os chips da Nvidia O secretário do Comércio dos Estados…",
+      "image": "https://s2-g1.glbimg.com/Gzf4priPXPHOjg16UHZ_z3cXmY0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/y/HPQWLTSQGsY2WXYrUImw/globo-canal-4-20261217-2000-frame-129035.jpeg",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/17/em-comissao-do-senado-secretario-do-comercio-dos-eua-fala-sobre-escandalo-de-espionagem-envolvendo-chips-da-nvidia.ghtml",
       "source": "g1",
-      "published": 1797537987000
+      "published": 1797555644000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Leonardo DiCaprio e Angelina Jolie estreiam documentário sobre cacique Raoni em 2027",
-      "summary": "Cacique Raoni e Leonardo DiCaprio Reprodução/Instagram Os atores Leonardo DiCaprio e Angelina Jolie estão produzindo um documentário sobre o cacique Raoni Metuktire, uma…",
-      "image": "https://s2-g1.glbimg.com/_AlFO_XfsBUMMLs-tYbX8oFtp4Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/V/AnA8cIQ2a5JspZ21ou4g/foto-g1-67-.png",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/17/leonardo-dicaprio-e-angelina-jolie-estreiam-documentario-sobre-cacique-raoni-em-2027.ghtml",
-      "source": "g1",
-      "published": 1797537953000
+      "title": "Além de bom ministro, MEC precisa de planos",
+      "summary": "Melhorar a aprendizagem na educação básica e rever o financiamento insustentável do ensino superior público deveriam estar entre os principais desafios do próximo…",
+      "image": "",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/alem-de-bom-ministro-mec-precisa-de-planos.shtml",
+      "source": "Folha de S.Paulo",
+      "published": 1797555600000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Homem fica ferido após ser atropelado em faixa do BRT em Sorocaba",
-      "summary": "Homem fica ferido após ser atropelado em faixa do BRT em Sorocaba Reprodução/Arquivo pessoal Um homem de 86 anos ficou ferido após ser atropelado na tarde desta…",
-      "image": "https://s2-g1.glbimg.com/RYnFsPdTq9FIoeVEdFVKs5Msodk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/B/uHhsAcSlubIbcl8bFtIg/texto-do-seu-paragrafo-2026-12-17t153206.514.png",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/17/homem-fica-ferido-apos-ser-atropelado-em-faixa-do-brt-em-sorocaba.ghtml",
-      "source": "g1",
-      "published": 1797537866000
+      "title": "'O melhor que se consegue projetar para o país em 2027 é um voo de galinha', diz leitor sobre economia",
+      "summary": "Expectativa Leia mais (12/17/2026 - 22h00)",
+      "image": "",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/o-melhor-que-se-consegue-projetar-para-o-pais-em-2027-e-um-voo-de-galinha-diz-leitor-sobre-economia.shtml",
+      "source": "Folha de S.Paulo",
+      "published": 1797555600000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Homem dá facadas em adolescente que havia ocupado casa da irmã dele e é preso em Patos de Minas",
-      "summary": "Um homem de 27 anos foi preso na manhã desta quinta-feira (17) suspeito de dar facadas em um adolescente de 17 anos no Bairro Jardim Panorâmico, em Patos de Minas.…",
-      "image": "https://s2-g1.glbimg.com/K4SkeH28byrtJx_eVWFG62rniks=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/f/J/GZ5KcoSoWFBeER2b2Vig/whatsapp-image-2023-12-19-at-10.17.31.jpeg",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/17/homem-da-facadas-em-adolescente-que-havia-ocupado-casa-da-irma-dele-e-e-preso-em-patos-de-minas.ghtml",
-      "source": "g1",
-      "published": 1797537859000
+      "title": "Nove em cada dez queixas de jornalistas sobre contas da Meta ficam sem solução, aponta estudo",
+      "summary": "Nove em cada dez queixas de jornalistas, comunicadores e veículos de imprensa sobre bloqueios, suspensões e outros problemas com contas na Meta e no Google ficaram sem…",
+      "image": "",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/nove-em-cada-dez-queixas-de-jornalistas-sobre-contas-da-meta-ficam-sem-solucao-aponta-estudo.shtml",
+      "source": "Folha de S.Paulo",
+      "published": 1797555600000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Imóveis atingidos por alagamentos em Mogi das Cruzes terão isenção de IPTU em 2027",
-      "summary": "Prefeita de Mogi das Cruzes detalha ações para enfrentar alagamentos após temporal A Prefeitura de Mogi das Cruzes anunciou, nesta quinta-feira (17), que imóveis…",
-      "image": "https://s2-g1.glbimg.com/CUZ49TPH3e968xwSwPr4AID-jlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/y/0IorGcSMKF30fCoNAH0Q/g1-minimo-1277x850.jpg",
-      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/17/imoveis-atingidos-por-alagamentos-em-mogi-das-cruzes-terao-isencao-de-iptu-em-2027.ghtml",
-      "source": "g1",
-      "published": 1797537799000
+      "title": "A redução de um privilégio que encarece os juros",
+      "summary": "Poucos benefícios tributários no Brasil são tão populares, e tão pouco discutidos, quanto a isenção de Imposto de Renda (IR) de títulos privados como LCIs (Letras de…",
+      "image": "",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/a-reducao-de-um-privilegio-que-encarece-os-juros.shtml",
+      "source": "Folha de S.Paulo",
+      "published": 1797555600000
     }
   ]
 }
