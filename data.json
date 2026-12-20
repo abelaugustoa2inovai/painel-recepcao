@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-20T13:56:52.394Z",
+  "updatedAt": "2026-12-20T18:06:49.801Z",
   "count": 25,
   "items": [
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Ultrapassagem proibida provoca acidente com duas mortes em rodovia de Guarani d'Oeste",
+      "summary": "Homem e mulher morrem em acidente em rodovia de Guarani d'Oeste (SP) Polícia Rodoviária Estadual/Divulgação Duas pessoas morreram e outras duas ficaram feridas em um…",
+      "image": "https://s2-g1.glbimg.com/lpqPnJtLFuWjCqcG-Z7o-JmaHrQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/i/wB62BfSteQ9s7EAJWGyw/g1-2026-12-20t130602.821.jpg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/20/ultrapassagem-proibida-provoca-acidente-com-duas-mortes-em-rodovia-de-guarani-doeste.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1797786331000
+    },
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Curso de medicina do interior de SP conquista nota máxima no Enamed 2026 e fica entre as três melhores do país",
+      "summary": "Faculdade de Medicina de São José do Rio Preto (Famerp) tem concorrê169,8 candidatos por vaga Famerp/Divulgação 🩺 A Faculdade de Medicina de São José do Rio Preto…",
+      "image": "https://s2-g1.glbimg.com/TuXFS0rXG_Ncb-Qlls2RRremFo8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/A/Q/UBdjMmQmSAiI7ZPtBfFA/1.jpg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/20/curso-de-medicina-do-interior-de-sp-conquista-nota-maxima-no-enamed-2026-e-fica-entre-as-tres-melhores-do-pais.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1797776827000
+    },
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
@@ -33,224 +53,204 @@
       "published": 1797762600000
     },
     {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros",
-      "summary": "Parte da produção de ovos de Urupês (SP) é destinada a oito academias da região Reprodução / TV TEM No noroeste paulista, produtores rurais fogem do tradicional no campo…",
-      "image": "https://s2-g1.glbimg.com/JuO1TmEuIW7MzvplBsKHsjYz_FY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/h/pxd8iWTLmOA71JyYKpmw/nc-agrega-valor-201226-frame-2708.jpeg",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1797762600000
-    },
-    {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Previsão do tempo hoje para Valparaíso (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "summary": "Previsão do tempo hoje em Valparaíso g1 A previsão do tempo para este domingo (20) para Valparaíso (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com…",
-      "image": "https://s2-g1.glbimg.com/mcGnGQFLwew3lmAMjgVlizTsBNQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/O/B4dxvVQcuwbhCzVdMnCg/previsao-tempo-valpara-so-2026-12-20-image-today.jpeg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-valparaiso-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1797743219000
+      "category": "mercado",
+      "categoryLabel": "Mercado",
+      "title": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil",
+      "summary": "Uma placa com o nome &#8220;Wall Street&#8221; diante de uma bandeira brasileira, em frente à Bolsa de Valores de Nova York (NYSE), em Nova York (EUA), na terça-feira, 8…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/478110981.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/",
+      "source": "InfoMoney",
+      "published": 1797789780000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Santander conclui 1ª operação de duplicata escritural e já avalia oferta digital",
-      "summary": "José Cruz/Agência Brasil/Arquivo \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/01/real_moedadinheiro_jfcrz_abr_1701220046_1.jpeg?fit=1170%2C700&…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/01/real_moedadinheiro_jfcrz_abr_1701220046_1.jpeg?fit=300%2C179&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/business/santander-conclui-1a-operacao-de-duplicata-escritural-e-ja-avalia-oferta-digital/",
+      "title": "Para alguns conservadores, a repressão de Trump à imigração não foi o suficiente",
+      "summary": "(Foto: Kylie Cooper / Reuters) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T184019Z_339298274_RC2UROA9OB6S_RTRMADP_3_USA-TRUMP-1.…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T184019Z_339298274_RC2UROA9OB6S_RTRMADP_3_USA-TRUMP-1.jpg?fit=300%2C191&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mundo/para-alguns-conservadores-a-repressao-de-trump-a-imigracao-nao-foi-o-suficiente/",
       "source": "InfoMoney",
-      "published": 1797774123000
+      "published": 1797788767000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "“Como é que resolve? Não sei”, diz Tarcísio sobre enchentes em cidades de SP",
-      "summary": "(Foto: Divulgação/Governo de SP) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/tarcisio-de-freitas.jpeg?fit=1280%2C853&quality=70&strip=all\"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/tarcisio-de-freitas.jpeg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/politica/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-de-sp/",
+      "title": "Air India registra queixa policial contra funcionários por roubo de peças de aeronave",
+      "summary": "Avião da Air India em foto de 2025. Foto: REC and ROLL/Adobe Stock \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/03/Captura-de-tela-2026-03-21-121103-e1774105894712.png?fit=300%2C187&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mundo/air-india-registra-queixa-policial-contra-funcionarios-por-roubo-de-pecas-de-aeronave/",
       "source": "InfoMoney",
-      "published": 1797772650000
+      "published": 1797788578000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Ele perdeu o único cliente da noite para o dia. Hoje, projeta faturar R$ 2 bilhões",
-      "summary": "Marco Alberto Silva abriu a Engemon com um amigo da escola técnica, ficou sem trabalho quando o Banco Nacional quebrou e se reergueu com o UOL The post Ele perdeu o…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/ZAT-Engemon-2-low.jpg?fit=300%2C169&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/business/engemon-banco-nacional-data-centers/",
+      "title": "“Se o povo confiou no torneiro, por que não posso confiar no banqueiro?”, diz Lula",
+      "summary": "O presidente do Brasil, Luiz Inácio Lula da Silva, faz um gesto durante sua participação no evento Brasil pela Igualdade Racial 2026, realizado no âmbito do Mês da…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-11-30T212511Z_384756243_RC2KYOAM7YWZ_RTRMADP_3_BRAZIL-POLITICS-LULA.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/politica/se-o-povo-confiou-no-torneiro-por-que-nao-posso-confiar-no-banqueiro-diz-lula/",
       "source": "InfoMoney",
-      "published": 1797771600000
+      "published": 1797788095000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Cuba promete “inferno na Terra” a invasores em meio a pressão de Trump",
-      "summary": "Cuba&#8217;s President Miguel Diaz-Canel gestures during an event commemorating the 10th anniversary of late Cuban President Fidel Castro&#8217;s death, in Havana, Cuba,…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-11-27T035059Z_1726973405_RC20WOA27HPL_RTRMADP_3_CUBA-CASTRO-ANNIVERSARY-e1797771069481.jpg?fit=200%2C300&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/mundo/cuba-promete-inferno-na-terra-a-invasores-em-meio-a-pressao-de-trump/",
-      "source": "InfoMoney",
-      "published": 1797771154000
-    },
-    {
-      "category": "mercado",
-      "categoryLabel": "Mercado",
-      "title": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
-      "summary": "Alves negociou financiamentos externos para modernizar laboratórios dos centros de pesquisa e instituiu um programa de comunicação social para o diálogo com a sociedade…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Eliseu-Alves-Embrapa.jpg?fit=300%2C199&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/brasil/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos/",
-      "source": "InfoMoney",
-      "published": 1797770899000
+      "title": "Maioria dos consumidores deixa compras de Natal para a última semana",
+      "summary": "O maior volume de vendas no varejo natalino deve ser registraado na próxima semana. Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem presentear ainda não…",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+      "source": "Feed Editoria",
+      "published": 1797786960000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Inglaterra fortalece clubes médios e amplia distância para outras ligas da Europa",
-      "summary": "Premier League fortalece clubes fora do Big Six e amplia distância para rivais europeus O post Inglaterra fortalece clubes médios e amplia distância para outras ligas da…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/10/AFP__20261021__D3ZP8CR__v1__HighRes__FblEurC1AstonVillaViking.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/premier-league-vantagem-financeira-europa/",
+      "title": "Com assistência de Cristiano, Al-Nassr bate Al-Kholood e vai à final da Supercopa Saudita",
+      "summary": "Com assistência de Cristiano, Al-Nassr bate Al-Kholood e vai à final da Supercopa Saudita O post Com assistência de Cristiano, Al-Nassr bate Al-Kholood e vai à final da…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261212__E2CA4NR__v1__HighRes__FblKsaNassrShabab.webp",
+      "link": "https://www.gazetaesportiva.com/al-nassr/al-nassr-al-kholood-supercopa-saudita-final/",
       "source": "Gazeta Esportiva",
-      "published": 1797764456000
+      "published": 1797789250000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Cobiçado por grandes clubes, Endrick chama atenção como titular na Europa; veja números",
-      "summary": "Cobiçado por grandes clubes, Endrick chama atenção como titular na Europa O post Cobiçado por grandes clubes, Endrick chama atenção como titular na Europa; veja números…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/10/AFP__20261020__gardin-realmadr261018_npngL__v1__HighRes__RealMadridVsSevillaFcLaliga-1.webp",
-      "link": "https://www.gazetaesportiva.com/times/real-madrid/cobicado-por-grandes-clubes-endrick-chama-atencao-como-titular-na-europa-veja-numeros/",
+      "title": "Joaquín Papa encara pressão como motivação e promete Flamengo protagonista",
+      "summary": "Joaquín Papa encara pressão como motivação e promete Flamengo protagonista O post Joaquín Papa encara pressão como motivação e promete Flamengo protagonista apareceu…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/Joaquin-Papa.webp",
+      "link": "https://www.gazetaesportiva.com/times/flamengo/joaquin-papa-encara-pressao-como-motivacao-e-promete-flamengo-protagonista-2/",
       "source": "Gazeta Esportiva",
-      "published": 1797764438000
+      "published": 1797788106000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Das seleções às ligas dos EUA, basquete do Brasil fecha 2026 com feitos históricos",
-      "summary": "Brasil faz temporada histórica rumo ao Mundial de basquete O post Das seleções às ligas dos EUA, basquete do Brasil fecha 2026 com feitos históricos apareceu primeiro em…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-11-28-101053-768x388-1.webp",
-      "link": "https://www.gazetaesportiva.com/mais-esportes/basquete/das-selecoes-as-ligas-dos-eua-basquete-do-brasil-fecha-2026-com-feitos-historicos/",
+      "title": "Melhores momentos: St. Pauli 1 x 4 Hertha BSC pela Segunda Divisão da Bundesliga",
+      "summary": "Melhores momentos: St. Pauli 1 x 4 Hertha BSC pela Segunda Divisão da Bundesliga O post Melhores momentos: St. Pauli 1 x 4 Hertha BSC pela Segunda Divisão da Bundesliga…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/St.-Pauli-1.webp",
+      "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/melhores-momentos-st-pauli-1-x-4-hertha-bsc-pela-segunda-divisao-da-bundesliga/",
       "source": "Gazeta Esportiva",
-      "published": 1797764400000
+      "published": 1797787517000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto",
-      "summary": "Com média de 1,17 gol por partida em 2026, o Corinthians enfrenta o desafio de aumentar sua produtividade ofensiva e definir o futuro de seus principais artilheiros para…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/251503.webp",
-      "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-ataque-baixa-produtividade-artilheiros-2026/",
+      "title": "Grêmio acerta com Bruno Rodrigues; veja lances do atacante",
+      "summary": "Grêmio acerta com Bruno Rodrigues; veja lances do atacante O post Grêmio acerta com Bruno Rodrigues; veja lances do atacante apareceu primeiro em Gazeta Esportiva .",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/Rodri.webp",
+      "link": "https://www.gazetaesportiva.com/times/gremio/gremio-acerta-com-bruno-rodrigues-veja-lances-do-atacante/",
       "source": "Gazeta Esportiva",
-      "published": 1797760834000
+      "published": 1797784608000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Ídolo indica caminho para Santos competir com Palmeiras e Flamengo e pede reforços",
-      "summary": "Ídolo do Santos quer reforços para duelar com Palmeiras e Flamengo O post Ídolo indica caminho para Santos competir com Palmeiras e Flamengo e pede reforços apareceu…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/53236968151_05499c3840_5k.webp",
-      "link": "https://www.gazetaesportiva.com/times/santos/dolo-santos-pede-reforcos-competir-palmeiras-flamengo/",
+      "title": "Melhores momentos: VfL Wolfsburg 1 x 1 DSC Arminia Bielefeld pela Segunda Divisão da Bundesliga",
+      "summary": "Melhores momentos: VfL Wolfsburg 1-1 DSC Arminia Bielefeld pela Segunda Divisão da Bundesliga O post Melhores momentos: VfL Wolfsburg 1 x 1 DSC Arminia Bielefeld pela…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/VfL-Wolfsburg.webp",
+      "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/melhores-momentos-vfl-wolfsburg-1-1-dsc-arminia-bielefeld-pela-segunda-divisao-da-bundesliga/",
       "source": "Gazeta Esportiva",
-      "published": 1797760821000
+      "published": 1797783931000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Ataque hacker afeta abastecimento de supermercados na Austrália",
-      "summary": "Um ataque hacker à rede Woolworths deixou prateleiras vazias e afetou a distribuição de alimentos na Austrália antes do Natal O post Ataque hacker afeta abastecimento de…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/woolworths-1024x683.jpg",
-      "link": "https://olhardigital.com.br/2026/12/20/seguranca/ataque-hacker-afeta-abastecimento-de-supermercados-na-australia/",
+      "title": "Anthropic amplia bloqueios no Claude, admite ‘efeitos colaterais’ e enfrenta onda de críticas",
+      "summary": "A Anthropic anunciou na sexta-feira, 18, que vai ampliar as travas de segurança do Claude para restringir o uso da ferramenta em pesquisas de inteligência artificial .…",
+      "image": "https://www.estadao.com.br/resizer/v2/SWYXUSMDGFFHXE2O2QXO7UEOAI.jpg?quality=80&amp;auth=e52cceb3f21f2dd64c4c351f137bc1b211323f0b4f9188f080368bd74d7b66cd&amp;width=710",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/anthropic-amplia-bloqueios-no-claude-admite-efeitos-colaterais-e-enfrenta-onda-de-criticas/",
+      "source": "Novidades do TecMundo",
+      "published": 1797788700000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Anthropic vai restringir pesquisas de IA no próximo modelo Opus",
+      "summary": "Novas regras do Claude visam conter multiplicadores de computação em LLMs, mas mantêm liberadas pesquisas em modelos fora dessa categoria O post Anthropic vai restringir…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/grandes-modelos-de-linguagem-1024x492.jpg",
+      "link": "https://olhardigital.com.br/2026/12/20/inteligencia-artificial/anthropic-vai-restringir-pesquisas-de-ia-no-proximo-modelo-opus/",
       "source": "Olhar Digital",
-      "published": 1797771677000
+      "published": 1797787816000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "É HOJE! Starship decola e busca feito inédito; OD transmite",
-      "summary": "A SpaceX tenta recuperar o propulsor Super Heavy e a nave Starship na mesma missão, um marco para a reutilização do sistema de lançamento O post É HOJE! Starship decola…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/starship-pouso-1-1024x640.jpg",
-      "link": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/e-hoje-starship-decola-e-busca-feito-inedito-od-transmite/",
+      "title": "Hora de equipar seu home office: notebooks em promoção na Amazon",
+      "summary": "Se você está em busca de um notebook novo ou de um acessório para proteger o seu, a Amazon reúne agora uma seleção interessante de produtos em promoção. Reunimos três…",
+      "image": "https://m.media-amazon.com/images/I/316Gju4U3tL._SL500_.jpg",
+      "link": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-equipar-seu-home-office-notebooks-em-promocao-na-amazon-2/",
       "source": "Olhar Digital",
-      "published": 1797769437000
+      "published": 1797787006000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Jogos de hoje (20/12/26): onde assistir futebol ao vivo e horários das partidas",
-      "summary": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (20/12/26) do futebol do Brasil e do mundo na TV e no streaming O post Jogos de…",
+      "title": "Hora de turbinar seu setup: notebooks gamer em promoção na Amazon",
+      "summary": "Se você está pensando em dar um salto de qualidade nos seus jogos, este é um bom momento para pesquisar. Reunimos três notebooks gamer em promoção na Amazon — com telas…",
+      "image": "https://m.media-amazon.com/images/I/41pAxtXsTiL._SL500_.jpg",
+      "link": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-turbinar-seu-setup-notebooks-gamer-em-promocao-na-amazon-3/",
+      "source": "Olhar Digital",
+      "published": 1797785506000
+    },
+    {
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Motorola em destaque: escolha o Moto G ideal para você",
+      "summary": "A Motorola segue como uma das marcas mais populares no Brasil quando o assunto é custo-benefício em smartphones. Se você está pensando em trocar de celular ou presentear…",
+      "image": "https://m.media-amazon.com/images/I/41LfjkdaJZL._SL500_.jpg",
+      "link": "https://olhardigital.com.br/2026/12/20/reviews/motorola-em-destaque-escolha-o-moto-g-ideal-para-voce/",
+      "source": "Olhar Digital",
+      "published": 1797784006000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Jiboia é encontrada enroscada em portão de residência em RO",
+      "summary": "Jiboia é encontrada enroscada em portão de residência em RO A jiboia foi encontrada enroscada no portão de uma residência em Vilhena (RO), no sábado (19). Um vídeo…",
+      "image": "https://s2-g1.glbimg.com/WYijDtfnTslfshGnkjfMycQDLRA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/4/Oqm1udRNajjYA4TJgA4Q/texto-do-seu-paragrafo-1-.jpg",
+      "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/20/jiboia-e-encontrada-enroscada-em-portao-de-residencia-em-ro.ghtml",
+      "source": "g1",
+      "published": 1797789815000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Motorista foge da PM, atinge bar com carro e deixa uma pessoa ferida na Avenida Itália, em Taubaté",
+      "summary": "Delegacia Seccional da Polícia Civil de Taubaté (SP) Laurene Santos/TV Vanguarda Um motorista de 42 anos fugiu de uma abordagem policial, perdeu o controle do carro e…",
+      "image": "https://s2-g1.glbimg.com/t0yFYZDY-vXFNlXikoIPJeLkdao=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/m/Y/cqHNPSRkKgaDbkv1qmMg/whatsapp-image-2024-06-19-at-12.42.22.jpeg",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/20/motorista-foge-da-pm-atinge-bar-com-carro-e-deixa-uma-pessoa-ferida-na-avenida-italia-em-taubate.ghtml",
+      "source": "g1",
+      "published": 1797789699000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Turista de MG morre em hospital após ser arrastado pela correnteza em Guarujá; filho também morreu",
+      "summary": "Turista de MG morre e pai é socorrido em estado grave após família ser arrastada no mar Um turista de 62 anos morreu após ser arrastado pela correnteza na Praia da…",
+      "image": "https://s2-g1.glbimg.com/EapNF-0cTyQxiATio7tCh4obEKY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/Z/ftpL8gQuORsqmnRn4beg/atendimento-praia-guaruja.jpg",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/20/turista-de-mg-morre-em-hospital-apos-ser-arrastado-pela-correnteza-em-guaruja-filho-tambem-morreu.ghtml",
+      "source": "g1",
+      "published": 1797789697000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Papa Leão XIV faz apelo pela paz e pela reconciliação às vésperas do Natal",
+      "summary": "O papa Leão XIV saudou neste domingo a decisão de Cuba de libertar centenas de presos por meio de um indulto de Natal e manifestou a esperança de que os cessar-fogos…",
+      "image": "https://s2-g1.glbimg.com/NseF1BByt1G9FSb7CTncZU3WRcY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/o/FlOYDmTgSOsWE0vnj10A/ap26354417616161.jpg",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/papa-leao-xiv-faz-apelo-pela-paz-e-pela-reconciliacao-as-vesperas-do-natal.ghtml",
+      "source": "g1",
+      "published": 1797789691000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Breve demais para tanta história, filme resgata a imprensa LGBT no país",
+      "summary": "Antes de conquistar espaço nos grandes jornais brasileiros, a população LGBTQIA+ encontrou em publicações artesanais uma forma de registrar a própria existência. Uma das…",
       "image": "",
-      "link": "https://olhardigital.com.br/2026/12/20/internet-e-redes-sociais/jogos-de-hoje-20-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
-      "source": "Olhar Digital",
-      "published": 1797764400000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto",
-      "summary": "No ano que passou, os protagonistas na tecnologia foram os agentes de inteligência artificial. Há motivos para celebrar e se preocupar O post 2026 em retrospectiva:…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/20/colunistas/2026-em-retrospectiva-agentes-de-ia-dinheiro-em-escala-e-uma-conta-de-seguranca-que-chegou-junto/",
-      "source": "Olhar Digital",
-      "published": 1797761040000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "Arsenal x Manchester United: onde assistir, horário e escalações do jogo da Premier League",
-      "summary": "Confira onde assistir, horário e prováveis escalações de Arsenal e Manchester United; o duelo é válido pela 16ª rodada da Premier League O post Arsenal x Manchester…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/20/internet-e-redes-sociais/arsenal-x-manchester-united-onde-assistir-horario-e-escalacoes-do-jogo-da-premier-league/",
-      "source": "Olhar Digital",
-      "published": 1797754200000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Poodles vencem adversários e dominam palco em show natalino de talentos em Hong Kong",
-      "summary": "Com fantasias de Natal, cães participam de show de talentos em Hong Kong Não tem para ninguém: o pódio é das poodles. Elas dominaram o concurso canino de talentos que…",
-      "image": "https://s2-g1.glbimg.com/I7y2bJ80Suf4BPpeE_mSgReu0Vk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/E/GY4zGbR9GRpEeiWKOYdw/dog-unboxing.jpg",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/poodles-vencem-adversarios-e-dominam-palco-em-show-natalino-de-talentos-em-hong-kong.ghtml",
-      "source": "g1",
-      "published": 1797774655000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
-      "summary": "Imagem de satélite feita em 16 de novembro de 2026 mostra dois pontos de impacto na Ponte de Kerch após um ataque ucraniano. A estrutura liga a Rússia à Crimeia, anexada…",
-      "image": "https://s2-g1.glbimg.com/mcYGL5tKBxC0I1hNPiqlJpxl2JM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/f/SggN5PQo6YtuB0htxU9g/ap26322577348394.jpg",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
-      "source": "g1",
-      "published": 1797774640000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Polícia Militar apreende mais de 200 kg de drogas em casa de luxo em Marabá, no Pará",
-      "summary": "Polícia apreende drogas em casa de alto padrão em Marabá, no PA Uma operação da Polícia Militar resultou na apreensão de mais de 200 quilos de drogas em uma casa de alto…",
-      "image": "https://s2-g1.glbimg.com/IeRnU2RQ87xuOi6UsEFl_zvGq1s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/q/ySQvFxTAuiAauzE3DqcA/drogas.jpg",
-      "link": "https://g1.globo.com/pa/para/2026/policia-militar-apreende-mais-de-200-kg-de-drogas-em-casa-de-luxo-em-maraba-no-para.ghtml",
-      "source": "g1",
-      "published": 1797774587000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Homem confessa ter ateado fogo em morador de rua que morreu após ter 75% do corpo queimado em MS",
-      "summary": "Jovem em situação de rua morre após ter corpo incendiado em calçada de Campo Grande João Victor Bento Ferreira, de 28 anos, foi preso na noite deste sábado (19), no…",
-      "image": "https://s2-g1.glbimg.com/1nBtMLz2FFKpyx6xN8vi49F2KSc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/4/DEz18DSGiOTHYh64sI5g/gcm-26-.png",
-      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/20/homem-confessa-ter-ateado-fogo-em-morador-de-rua-que-morreu-apos-ter-75percent-do-corpo-queimado-em-ms.ghtml",
-      "source": "g1",
-      "published": 1797774445000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
-      "summary": "Experimento do MIT mostra como sinais de rádio e inteligência artificial permitem reproduzir os movimentos de uma pessoa mesmo quando ela está atrás de uma parede…",
-      "image": "https://s2-g1.glbimg.com/sVrWEO9mjgcYh_1PZ_3TmT9wDyY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/m/PJIYH2Q0CiShtyzFBWWg/montagem-horizontal-1280x720px-45-.jpg",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/20/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.ghtml",
-      "source": "g1",
-      "published": 1797774161000
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/breve-demais-para-tanta-historia-filme-resgata-a-imprensa-lgbt-no-pais.shtml",
+      "source": "Folha de S.Paulo",
+      "published": 1797789600000
     }
   ]
 }
