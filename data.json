@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:58:16.341Z",
+  "updatedAt": "2026-12-21T03:13:47.543Z",
   "count": 25,
   "items": [
     {
@@ -105,6 +105,46 @@
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
+      "title": "Carlos Tévez marca quatro gols em despedida na Bombonera com presença de Messi",
+      "summary": "Carlos Tévez reuniu grandes nomes do futebol mundial neste domingo para uma partida beneficente de despedida na Bombonera, em Buenos Aires. O evento contou com a…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261221__E34849Y__v3__HighRes__FblArgFriendlyFarewellTevez.webp",
+      "link": "https://www.gazetaesportiva.com/futebol/futebol-internacional/carlos-tevez-reune-messi-e-lendas-do-futebol-em-despedida-na-bombonera/",
+      "source": "Gazeta Esportiva",
+      "published": 1797816602000
+    },
+    {
+      "category": "esportes",
+      "categoryLabel": "Esportes",
+      "title": "Chelsea x Aston Villa: onde assistir, prováveis escalações e horário da partida pelo Inglês",
+      "summary": "Chelsea e Aston Villa se enfrentam nesta segunda-feira, às 17h (de Brasília), em Stamford Bridge, pela 16ª rodada do Campeonato Inglês. Separadas por apenas um ponto na…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261212__E2CB3Z9__v1__HighRes__FblEngPrManCityChelsea.webp",
+      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/chelsea-x-aston-villa-onde-assistir-premier-league-16-rodada/",
+      "source": "Gazeta Esportiva",
+      "published": 1797816153000
+    },
+    {
+      "category": "esportes",
+      "categoryLabel": "Esportes",
+      "title": "Famalicão x Porto pelo Português: veja prováveis escalações e onde assistir",
+      "summary": "Famalicão x Porto pelo Português: veja prováveis escalações e onde assistir O post Famalicão x Porto pelo Português: veja prováveis escalações e onde assistir apareceu…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2EH6Q9__v1__HighRes__FblPorLigaPortoAmadora.webp",
+      "link": "https://www.gazetaesportiva.com/campeonatos/liga-nos/famalicao-porto-onde-assistir-horario-escalacoes-campeonato-portugues/",
+      "source": "Gazeta Esportiva",
+      "published": 1797807647000
+    },
+    {
+      "category": "esportes",
+      "categoryLabel": "Esportes",
+      "title": "Rio Ave x Benfica: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Português",
+      "summary": "Embalado por sete vitórias consecutivas no Campeonato Português, o Benfica visita o Rio Ave em busca de igualar a pontuação do líder Porto. O post Rio Ave x Benfica:…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261130__D93W3B8__v1__HighRes__FblPorLigaBenficaFamalicao.webp",
+      "link": "https://www.gazetaesportiva.com/times/benfica/rio-ave-x-benfica-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pelo-campeonato-portugues/",
+      "source": "Gazeta Esportiva",
+      "published": 1797807622000
+    },
+    {
+      "category": "esportes",
+      "categoryLabel": "Esportes",
       "title": "Messi se emociona ao recordar conquista da Copa do Mundo e apoio do pai",
       "summary": "Lionel Messi relembrou momentos marcantes de sua trajetória com a Seleção Argentina e destacou a importância do apoio familiar ao longo da carreira. Em entrevista antes…",
       "image": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261128__2307190891__v1__MidRes__ColumbusCrewVInterMiamiCfAudi2026MlsCupPlayof.webp",
@@ -113,44 +153,24 @@
       "published": 1797806909000
     },
     {
-      "category": "esportes",
-      "categoryLabel": "Esportes",
-      "title": "Pochettino classifica como ‘desastre’ United estar na zona de rebaixamento no Natal",
-      "summary": "Pochettino classifica como 'desastre' United estar na zona de rebaixamento no Natal O post Pochettino classifica como ‘desastre’ United estar na zona de rebaixamento no…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/w9dovdrn-1920Pochettino.webp",
-      "link": "https://www.gazetaesportiva.com/times/manchester-united/pochettino-classifica-como-desastre-united-estar-na-zona-de-rebaixamento-no-natal/",
-      "source": "Gazeta Esportiva",
-      "published": 1797806100000
-    },
-    {
-      "category": "esportes",
-      "categoryLabel": "Esportes",
-      "title": "Melhores momentos: Schalke 04 2 x 1 M’gladbach pela Bundesliga",
-      "summary": "Melhores momentos: FC Schalke 04 2 x 1 M'gladbach pela Bundesliga O post Melhores momentos: Schalke 04 2 x 1 M’gladbach pela Bundesliga apareceu primeiro em Gazeta…",
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Apple vai aplicar marca d’água em fotos editadas com IA",
+      "summary": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente. O post Apple vai aplicar marca d’água em fotos editadas com IA apareceu…",
       "image": "",
-      "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/melhores-momentos-fc-schalke-04-2-x-1-mgladbach-pela-bundesliga/",
-      "source": "Gazeta Esportiva",
-      "published": 1797805775000
+      "link": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
+      "source": "Olhar Digital",
+      "published": 1797812938000
     },
     {
-      "category": "esportes",
-      "categoryLabel": "Esportes",
-      "title": "Melhores momentos: Union Berlin 1 x 5 Hoffenheim pela Bundesliga",
-      "summary": "Melhores momentos: Union Berlin 1 x 5 Hoffenheim pela Bundesliga O post Melhores momentos: Union Berlin 1 x 5 Hoffenheim pela Bundesliga apareceu primeiro em Gazeta…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/Union-Ber.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/melhores-momentos-union-berlin-1-x-5-hoffenheim-pela-bundesliga/",
-      "source": "Gazeta Esportiva",
-      "published": 1797805514000
-    },
-    {
-      "category": "esportes",
-      "categoryLabel": "Esportes",
-      "title": "São Paulo sonda situação do volante Baralhas, do Vitória",
-      "summary": "O São Paulo sondou a situação do volante Gabriel Baralhas, do Vitória., para tentar contratá-lo visando a próxima temporada. A diretoria eleita, mesmo sem ter sido…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/55681087497_39f817c1d6_k.webp",
-      "link": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-sonda-baralhas-vitoria/",
-      "source": "Gazeta Esportiva",
-      "published": 1797804633000
+      "category": "tecnologia",
+      "categoryLabel": "Tecnologia",
+      "title": "Telescópio Gaia revela milhares de candidatos a exoplanetas em novo mapeamento",
+      "summary": "Missão mapeou cerca de 2 bilhões de estrelas na Via Láctea e ampliou expressivamente a lista de mundos fora do Sistema Solar que aguardam confirmação científica O post…",
+      "image": "",
+      "link": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/telescopio-gaia-revela-milhares-de-candidatos-a-exoplanetas-em-novo-mapeamento/",
+      "source": "Olhar Digital",
+      "published": 1797807629000
     },
     {
       "category": "tecnologia",
@@ -183,74 +203,54 @@
       "published": 1797799687000
     },
     {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "IA da OpenAI pode ter resolvido mais um problema do Prêmio do Milênio na matemática",
-      "summary": "A conjectura de Birch e Swinnerton-Dyer está em aberto há cerca de 60 anos, mas a suposta solução ainda precisa passar por verificação independente. O post IA da OpenAI…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/20/pro/ia-da-openai-pode-ter-resolvido-mais-um-problema-do-premio-do-milenio-na-matematica/",
-      "source": "Olhar Digital",
-      "published": 1797796623000
-    },
-    {
-      "category": "tecnologia",
-      "categoryLabel": "Tecnologia",
-      "title": "GTA VI chegou ao Xbox: confira uma seleção de jogos em oferta na Amazon",
-      "summary": "O catálogo de jogos para Xbox nunca esteve tão movimentado. Entre lançamentos aguardados e clássicos que resistem ao tempo, a Amazon reúne uma seleção com ótimas opções…",
-      "image": "https://m.media-amazon.com/images/I/51zUaTgyECL._SL500_.jpg",
-      "link": "https://olhardigital.com.br/2026/12/20/reviews/gta-vi-chegou-ao-xbox-confira-uma-selecao-de-jogos-em-oferta-na-amazon/",
-      "source": "Olhar Digital",
-      "published": 1797796006000
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Sicredi conquista Selo de Prevenção a Fraudes pelo terceiro ano consecutivo",
+      "summary": "Sicredi conquista, pelo terceiro ano consecutivo, o Selo de Prevenção a Fraudes concedido pela Fin e pela Febraban Divulgação A evolução dos serviços financeiros e dos…",
+      "image": "https://s2-g1.glbimg.com/PTzr9AHtOfedbs3nnfX518FyyLM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/i/20OB4QQI2GvzVyEyn3BQ/2026-sicredi-seloprevencaofraudes-materia.png",
+      "link": "https://g1.globo.com/rj/regiao-serrana/especial-publicitario/sicredi-paranapanema-serrana-parcerias-impulsionam-a-regiao-serrana/noticia/2026/12/21/sicredi-conquista-selo-de-prevencao-a-fraudes-pelo-terceiro-ano-consecutivo.ghtml",
+      "source": "g1",
+      "published": 1797822241000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Mais de 130 bairros da Grande BH podem ficar sem água até segunda-feira",
-      "summary": "Vertedouro do reservatório Várzea das Flores Copasa/Divulgação A Copasa informou que mais de 130 bairro da Grande BH podem ficar sem água até a manhã desta…",
-      "image": "https://s2-g1.glbimg.com/Fj3E91YBBx3KbHA2IsDqBG5Ykhc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/a/a/6RfOpLQpiyPDEU8IeDkg/globocop-bdmg-11-jan-2022-frame-54489.jpeg",
-      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/20/mais-de-130-bairros-da-grande-bh-podem-ficar-sem-agua-ate-segunda-feira.ghtml",
+      "title": "Pista de patinação e tobogã com trenó garantem lazer na Vila do Papai Noel",
+      "summary": "Pista de patinação no gelo sintético é uma das atrações mais procuradas pelo público na Vila do Papai Noel, na Praia Campista Arquivo Secom A Vila do Papai Noel,…",
+      "image": "https://s2-g1.glbimg.com/C_dHDnYCPBE_9zOvoy9KIiUAvkg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/g/8BLvRYRfAO3alrAa6pPw/foto-1-gelo-no-natal.webp",
+      "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/brk-ambiental/noticia/2026/12/21/pista-de-patinacao-e-toboga-com-treno-garantem-lazer-na-vila-do-papai-noel.ghtml",
       "source": "g1",
-      "published": 1797807227000
+      "published": 1797822121000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Empresa anuncia 24 vagas de emprego e estágio em São Luís; veja oportunidades",
-      "summary": "Carteira de trabalho Jorge Júnior/Rede Amazônica A Vitae Desenvolvimento Empresarial está com 24 vagas de emprego e estágio abertas em São Luís, no Maranhão. Desse…",
-      "image": "https://s2-g1.glbimg.com/3JMmbCWAgl_54cyBlp311RCdjVM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/Y/L0QhU8RyqAAu6DX7WAkg/cateira-1.jpg",
-      "link": "https://g1.globo.com/ma/maranhao/concursos-e-emprego/noticia/2026/12/20/vagas-de-emprego-e-estagio-em-sao-luis.ghtml",
+      "title": "Primeira audiência pública debate revisão do Plano Diretor",
+      "summary": "Primeira audiência Pública de apresentação e discussão da revisão do Plano Diretor do Município Divulgação A Prefeitura de Rio das Ostras realizou a primeira Audiência…",
+      "image": "https://s2-g1.glbimg.com/7LbaeTpfxV6ZvRW7UmXSmuJB9BA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/w/3xzRCOQhmrFHgVWIETNQ/320x180-foto-destaque-horizontal-3-.jpg",
+      "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/21/primeira-audiencia-publica-debate-revisao-do-plano-diretor.ghtml",
       "source": "g1",
-      "published": 1797806720000
+      "published": 1797822120000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "MS recebe 350 doses da vacina contra mpox e amplia vacinação; veja quem pode receber",
-      "summary": "Doses de vacina chegando a Capital do MS (Foto: Divulgação) Mato Grosso do Sul recebeu 350 doses da vacina contra a mpox no fim da tarde deste domingo (20), um dia antes…",
-      "image": "https://s2-g1.glbimg.com/OZUyPHy43_YRlwbIShJM6UHbSqk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/2/mPXz26TBaGVZmWpBHqNg/cerol-3-.png",
-      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/20/ms-recebe-350-doses-da-vacina-contra-mpox-e-amplia-vacinacao-veja-quem-pode-receber.ghtml",
+      "title": "Homem mata mulher de 48 anos a socos e chutes dentro de bar na Zona Sul de SP",
+      "summary": "Mulher morre após ser agredida com socos e chutes dentro de bar na Zona Sul de SP; suspeito foi identificado Reprodução Uma mulher de 48 anos morreu após ser agredida…",
+      "image": "https://s2-g1.glbimg.com/lJKmJQpVfaPcgo68SZN0NOpE8zE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/o/XaCivhTnC1onCqJH0rHg/fotojet-159-.jpg",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/21/homem-mata-mulher-de-48-anos-a-socos-e-chutes-dentro-de-bar-na-zona-sul-de-sp.ghtml",
       "source": "g1",
-      "published": 1797806597000
+      "published": 1797822060000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Incêndio atinge área de 300 mil metros quadrados e mobiliza bombeiros e moradores em Parintins",
-      "summary": "Incêndio atinge área de mata em Parintins e mobiliza bombeiros e moradores Um incêndio de grandes proporções atingiu uma extensa área de vegetação na região do Aninga,…",
-      "image": "https://s2-g1.glbimg.com/UAagKru47Zp3tEXCSlW-_CfDgvE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/W/Dta4gARv6qsimyA3UG7Q/captura-de-tela-2026-12-20-182737.png",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/20/incendio-atinge-area-de-300-mil-metros-quadrados-e-mobiliza-bombeiros-e-moradores-em-parintins.ghtml",
+      "title": "Solstício de verão: dia mais longo do ano acontece hoje com a chegada da nova estação",
+      "summary": "Milhares acompanham solstício de verão em Stonehenge O verão começa às 17h50 desta segunda-feira (21), e traz consigo o solstício de verão. Este fenômeno astronômico faz…",
+      "image": "https://s2-g1.glbimg.com/PfKc0rjeMg58PoA0F-4imN2oYlU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/A/X/4NVuibT0CLdvYWSQomjQ/img-20190210-wa0001.jpg",
+      "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/21/solsticio-de-verao-dia-mais-longo-do-ano.ghtml",
       "source": "g1",
-      "published": 1797806587000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Três crianças morrem após carro cair em açude no interior do Ceará",
-      "summary": "Três crianças morrem após carro cair em açude no interior do Ceará Três crianças morreram após um carro cair no Açude Umari, na cidade do Crato, Cariri cearense, na…",
-      "image": "https://s2-g1.glbimg.com/9hAfPRmPoIdf35LV1j5SclsuJK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/q/lah6izTVmffJQzHXJWdA/criancas-morrem-em-acidente-de-carro-no-ceara.jpg",
-      "link": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/20/tres-criancas-morrem-apos-carro-cair-em-acude-no-interior-do-ceara.ghtml",
-      "source": "g1",
-      "published": 1797806434000
+      "published": 1797822060000
     }
   ]
 }
