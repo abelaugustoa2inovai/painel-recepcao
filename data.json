@@ -1,13 +1,43 @@
 {
-  "updatedAt": "2026-12-23T08:03:18.487Z",
+  "updatedAt": "2026-12-23T16:57:30.836Z",
   "count": 25,
   "items": [
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
+      "title": "Motorista de veículo de luxo é flagrado a quase 200 km/h em rodovia no interior de SP",
+      "summary": "Motorista de veículo de luxo é flagrado a 186km/h na BR-153, em São José do Rio Preto (SP) Polícia Rodoviária Federal/Divulgação O motorista de um veículo utilitário de…",
+      "image": "https://s2-g1.glbimg.com/vCZs20xqQnjWRRx991QKquVv3u4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/n/nXvLHGQlmuHvEBN4pRlA/g1-2026-12-23t094540.519.jpg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/23/motorista-de-veiculo-de-luxo-e-flagrado-a-quase-200-kmh-em-rodovia-no-interior-de-sp.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1798037313000
+    },
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Ocupante de carro morre após ser atropelado ao parar no acostamento em Guaraçaí",
+      "summary": "Acidente na SP-300 deixa um morto após carro parar sem sinalização no acostamento em Guaraçaí (SP) Portal CCM-Artesp/Divulgação O ocupante de um carro morreu após ser…",
+      "image": "https://s2-g1.glbimg.com/XYmWGyIq1MxOBltW25HOBWaoeOA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/I/qa0QAJQ92ARyIcLjSAjQ/g1-2026-12-23t091626.974.jpg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/23/ocupante-de-carro-morre-apos-ser-atropelado-ao-parar-no-acostamento-em-guaracai.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1798029209000
+    },
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Menino com câncer no cérebro vence quimioterapia e ganha carreata: 'Certeza que iríamos vencer', celebra mãe",
+      "summary": "Menino com câncer no cérebro conclui quimioterapia e ganha carreata Um buzinaço pelas ruas e a emoção de uma família que esperou quase um ano por aquele momento. Foi…",
+      "image": "https://s2-g1.glbimg.com/LZjgg3USRPXp-cGHi1RxL7rMwFI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/5/iO7BMGRT220VfWUN1wGw/foto-g1-2026-12-22t143144.911.png",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/23/menino-com-cancer-no-cerebro-vence-quimioterapia-e-ganha-carreata-certeza-que-iriamos-vencer-celebra-mae.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1798020867000
+    },
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
       "title": "Previsão do tempo hoje para Vitória Brasil (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "summary": "Previsão do tempo hoje em Vitória Brasil g1 A previsão do tempo para esta quarta-feira (23) para Vitória Brasil (SP) é de sol com muitas nuvens durante o dia e períodos…",
-      "image": "https://s2-g1.glbimg.com/i84jSjAfWo06KnyZhbjFT0RXuEo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/k/tjShBkQ6A5ReEnOfVOBA/previsao-tempo-vit-ria-brasil-2026-12-23-image-today.jpeg",
+      "image": "https://s2-g1.glbimg.com/9GycnkRvOERDiSRYixTt4xCFpiI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/R/BMgdSuQ86tQN88AFfxQw/previsao-tempo-vit-ria-brasil-2026-12-23-image-today.jpeg",
       "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-vitoria-brasil-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 > g1 Rio Preto",
       "published": 1798002431000
@@ -17,240 +47,210 @@
       "categoryLabel": "Rio Preto e Região",
       "title": "Previsão do tempo hoje para Valentim Gentil (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "summary": "Previsão do tempo hoje em Valentim Gentil g1 A previsão do tempo para esta quarta-feira (23) para Valentim Gentil (SP) é de sol com muitas nuvens durante o dia e…",
-      "image": "https://s2-g1.glbimg.com/Bzawt5hAItfXCR9HcV1k2Me4GEk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/B/8ynv06SgWzWBvi0wIoAA/previsao-tempo-valentim-gentil-2026-12-23-image-today.jpeg",
+      "image": "https://s2-g1.glbimg.com/ltM31ozDbEYrkYmFKfYsTdac7Uc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/Q/BKQUYRRGCDtaUlrPFqGg/previsao-tempo-valentim-gentil-2026-12-23-image-today.jpeg",
       "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-valentim-gentil-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "source": "g1 > g1 Rio Preto",
       "published": 1798002416000
     },
     {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Previsão do tempo hoje para União Paulista (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "summary": "Previsão do tempo hoje em União Paulista g1 A previsão do tempo para esta quarta-feira (23) para União Paulista (SP) é de sol com muitas nuvens durante o dia e períodos…",
-      "image": "https://s2-g1.glbimg.com/3czeknnIfllZ4N8n0vSDj-t1BNE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/3/p30k4WSmuqpzkeCBBPmA/previsao-tempo-uni-o-paulista-2026-12-23-image-today.jpeg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-uniao-paulista-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1798002415000
-    },
-    {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Previsão do tempo hoje para Turiúba (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "summary": "Previsão do tempo hoje em Turiúba g1 A previsão do tempo para esta quarta-feira (23) para Turiúba (SP) é de sol com muitas nuvens durante o dia e períodos de céu…",
-      "image": "https://s2-g1.glbimg.com/a3pgpJHCWQ32mU7Xl574Hay5KIw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/9/v7MTzFSgirswIsb55eAw/previsao-tempo-turi-ba-2026-12-23-image-today.jpeg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-turiuba-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1798002414000
-    },
-    {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Previsão do tempo hoje para Votuporanga (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "summary": "Previsão do tempo hoje em Votuporanga g1 A previsão do tempo para esta quarta-feira (23) para Votuporanga (SP) é de sol com muitas nuvens durante o dia e períodos de céu…",
-      "image": "https://s2-g1.glbimg.com/XqRbcMlhlWLGeXYRBIrytOuOThA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/K/DIP1Q6SfSLxIlqHgrPWg/previsao-tempo-votuporanga-2026-12-23-image-today.jpeg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-votuporanga-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1798002410000
+      "category": "mercado",
+      "categoryLabel": "Mercado",
+      "title": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta",
+      "summary": "Divulgação/Petrobras \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/08/FPSO-P-67_Credito_Andre-Motta-de-Souza_Agencia-Petrobras.jpg?fit=1100%2C73…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/FPSO-P-67_Credito_Andre-Motta-de-Souza_Agencia-Petrobras.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
+      "source": "InfoMoney",
+      "published": 1798045037000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Ele vendia cartões de Natal e chegou a morar no carro; hoje, tem fortuna de US$ 3 bi",
-      "summary": "ATENÇÃO: NÃO REUTILZAR ESSA IMAGEM. FAZ PARTE DO PACOTE EXCLUSIVO DO NYT \" data-image-caption=\" John Paul DeJoria, cofundador da Patron Spirits Co. e da John Paul…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/John-Paul-DeJoria-.jpg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/business/global/ele-vendia-cartoes-de-natal-e-chegou-a-morar-no-carro-hoje-tem-fortuna-de-us-3-bi/",
+      "title": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
+      "summary": "Painel eletrônico mostra cotações de ações na B3, em São Paulo \" data-image-caption=\" Painel eletrônico mostra cotações de ações na B3, em São Paulo 05/08/2024…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2024/09/Captura-de-tela-2024-09-06-100616.png?fit=300%2C202&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
       "source": "InfoMoney",
-      "published": 1798012800000
+      "published": 1798044610000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Irã habilita mulheres a pilotar motos. Mas elas não estão esperando permissão",
-      "summary": "Pessoas passam de carro e moto por um banner com a imagem do líder supremo do Irã, Mojtaba Khamenei, em uma rua de Teerã &#8211; 19/12/2026 (Foto: Majid Asgaripour/WANA…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Transito-em-Teera.jpg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/business/global/ira-habilita-mulheres-a-pilotar-motos-mas-elas-nao-estao-esperando-permissao/",
+      "title": "Mercado Livre (MELI34) corta comissão de afiliados e pode economizar US$ 113 mi",
+      "summary": "Funcionário do Mercado Livre em escritório em Buenos Aires, Argentina (Foto: REUTERS/Agustin Marcarian/Arquivo) \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2025/08/2025-08-04T200919Z_1_LYNXMPEL730SO_RTROPTP_4_MERCADOLIBRE-ARGENTINA-CEO.jpg?fit=300%2C198&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/mercado-livre-meli34-corta-comissao-de-afiliados-e-pode-economizar-us-113-mi/",
       "source": "InfoMoney",
-      "published": 1798012800000
+      "published": 1798044300000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Costa Rica: democracia mais antiga da A. Latina enfrenta teste de resistência",
-      "summary": "(Foto: Wikimedia Commons) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/Bandeira-da-Costa-Rica.jpg?fit=1280%2C971&quality=70&strip=all\"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Bandeira-da-Costa-Rica.jpg?fit=300%2C228&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/business/global/costa-rica-democracia-mais-antiga-da-a-latina-enfrenta-teste-de-resistencia/",
+      "title": "Ricardo Nunes exonera secretário de Cultura de SP após polêmicas envolvendo contratos",
+      "summary": "SP &#8211; DECORAÇÃO/NATAL/SP/CORREDOR NORTE-SUL &#8211; GERAL &#8211; Enfeites e iluminação natalina instalados no Corredor Norte-Sul, em São Paulo (SP), têm gerado…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/ATO20261127037.jpg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/politica/ricardo-nunes-exonera-secretario-de-cultura-de-sp-apos-polemicas-envolvendo-contratos/",
       "source": "InfoMoney",
-      "published": 1798012800000
+      "published": 1798043048000
     },
     {
       "category": "mercado",
       "categoryLabel": "Mercado",
-      "title": "Anúncios em mídias digitais devem ficar mais caros em 2027",
-      "summary": "Imagem: Pixabay \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/12/Cide-Digital.png?fit=1170%2C780&quality=70&strip=all\" />Aprovação do…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Cide-Digital.png?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/business/anuncios-em-midias-digitais-devem-ficar-mais-caros-em-2027/",
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila com dados de inflação em foco",
+      "summary": "Bolsas dos EUA operam mistas após PCE The post Ibovespa Hoje Ao Vivo: Bolsa oscila com dados de inflação em foco appeared first on InfoMoney .",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Ibovespa-ao-vivo-23.jpeg?fit=300%2C200&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
       "source": "InfoMoney",
-      "published": 1798012800000
-    },
-    {
-      "category": "mercado",
-      "categoryLabel": "Mercado",
-      "title": "Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027",
-      "summary": "Foto de Jakub Żerdzicki na Unsplash \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/Reforma-tributaria.png?fit=1169%2C780&quality=70&strip=all\"…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Reforma-tributaria.png?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/",
-      "source": "InfoMoney",
-      "published": 1798012800000
+      "published": 1798042889000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália",
-      "summary": "A Lazio venceu a Inter de Milão por 2 a 1, nesta terça-feira, em San Siro, e conquistou seu sexto título da Supercopa da Itália. Gustav Isaksen marcou os dois gols da…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261222__E39R6G4__v1__HighRes__FblItaCupInterLazio.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/serie-a/lazio-vence-inter-milao-titulo-supercopa-italia/",
+      "title": "Maresca fala sobre reforços e união no Manchester City",
+      "summary": "Maresca fala sobre reforços e união no Manchester City O post Maresca fala sobre reforços e união no Manchester City apareceu primeiro em Gazeta Esportiva .",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/8x4wf9ex-1920Maresca.webp",
+      "link": "https://www.gazetaesportiva.com/times/manchester-city/maresca-fala-sobre-reforcos-e-uniao-no-manchester-city/",
       "source": "Gazeta Esportiva",
-      "published": 1797995111000
+      "published": 1798044936000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "NBA aprova franquia em Las Vegas e terá primeira expansão desde 2004",
-      "summary": "NBA aprova franquia em Las Vegas e terá primeira expansão desde 2004 O post NBA aprova franquia em Las Vegas e terá primeira expansão desde 2004 apareceu primeiro em…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/01/AFP__20260115__2255808408__v1__MidRes__MemphisGrizzliesVOrlandoMagic.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/nba/nba-aprova-expansao-nova-franquia-las-vegas/",
+      "title": "Astros do Liverpool levam alegria de Natal a hospital infantil",
+      "summary": "Astros do Liverpool levam alegria de Natal a hospital infantil O post Astros do Liverpool levam alegria de Natal a hospital infantil apareceu primeiro em Gazeta…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/Astros.webp",
+      "link": "https://www.gazetaesportiva.com/times/liverpool/astros-do-liverpool-levam-alegria-de-natal-a-hospital-infantil/",
       "source": "Gazeta Esportiva",
-      "published": 1797994895000
+      "published": 1798044312000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Milwaukee Bucks demite gerente-geral após punição da NBA",
-      "summary": "Milwaukee Bucks demite gerente-geral após punição da NBA O post Milwaukee Bucks demite gerente-geral após punição da NBA apareceu primeiro em Gazeta Esportiva .",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261222__2310440466__v1__HighRes__MilwaukeeBucksVSanAntonioSpurs.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/nba/milwaukee-bucks-demite-gerente-geral-apos-punicao-da-nba/",
+      "title": "Executivo do Sport admite sondagem do São Paulo por Barletta, mas diz: “Não evoluiu”",
+      "summary": "Apresentado no Sport, o executivo Guilherme Sousa confirmou que o São Paulo sondou Barletta, mas que as conversas não avançaram para uma proposta oficial. O post…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/55608612744_ebbdc93c6b_c.jpg.webp",
+      "link": "https://www.gazetaesportiva.com/times/sao-paulo/executivo-do-sport-admite-sondagem-do-sao-paulo-por-barletta-mas-diz-nao-evoluiu/",
       "source": "Gazeta Esportiva",
-      "published": 1797994615000
+      "published": 1798043706000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Chelsea anuncia retorno da atacante australiana Sam Kerr",
-      "summary": "A atacante australiana Sam Kerr retornará ao Chelsea em janeiro, apenas seis meses após deixar o clube para defender o Gotham FC, dos Estados Unidos. Aos 33 anos, a…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20260815__2290532512__v1__HighRes__NjNyGothamFcVKansasCityCurrent.webp",
-      "link": "https://www.gazetaesportiva.com/futebol-feminino/sam-kerr-retorna-chelsea-gotham-fc/",
+      "title": "De Zerbi minimiza necessidade do Tottenham de contratar um novo centroavante",
+      "summary": "De Zerbi minimiza necessidade do Tottenham de contratar um novo centroavante O post De Zerbi minimiza necessidade do Tottenham de contratar um novo centroavante apareceu…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/aevlplbg-1920De-Zerbi.webp",
+      "link": "https://www.gazetaesportiva.com/times/tottenham/de-zerbi-minimiza-necessidade-do-tottenham-de-contratar-um-novo-centroavante/",
       "source": "Gazeta Esportiva",
-      "published": 1797994576000
+      "published": 1798043668000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Minas vence Norde Vôlei e encerra primeiro turno da Superliga Masculina no G5",
-      "summary": "Minas vence Norde Vôlei e encerra primeiro turno da Superliga Masculina no G5 O post Minas vence Norde Vôlei e encerra primeiro turno da Superliga Masculina no G5…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_958181823_2238073500434702_2024462243369790843_n.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/superliga-masculina-de-volei/minas-norde-volei-superliga-masculina/",
+      "title": "Corinthians recebe proposta de clube turco por Gui Negão",
+      "summary": "O Corinthians recebeu uma proposta do Erzurumspor, da Turquia, pelo empréstimo de Gui Negão, com opção de compra de 3,5 milhões de euros. O atacante de 19 anos também…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/250413.webp",
+      "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-clube-turco-gui-negao/",
       "source": "Gazeta Esportiva",
-      "published": 1797993357000
+      "published": 1798043301000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Lua hoje: confira a fase da Lua desta quarta-feira 23/12/2026",
-      "summary": "Em qual fase a Lua está hoje, 23 de dezembro de 2026? Confira e veja o calendário completo do mês O post Lua hoje: confira a fase da Lua desta quarta-feira 23/12/2026…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2022/07/fases-da-Lua-1024x186.png",
-      "link": "https://olhardigital.com.br/2026/12/23/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quarta-feira-23-12-2026/",
+      "title": "Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon",
+      "summary": "Se você estava esperando o momento certo para turbinar o armazenamento do seu PC ou notebook, chegou a hora. Reunimos cinco opções de SSDs NVMe PCIe Gen4 em promoção na…",
+      "image": "https://m.media-amazon.com/images/I/316eR402YoL._SL500_.jpg",
+      "link": "https://olhardigital.com.br/2026/12/23/reviews/hora-de-dar-um-upgrade-no-armazenamento-ssds-nvme-gen4-em-promocao-na-amazon-23/",
       "source": "Olhar Digital",
-      "published": 1798011900000
+      "published": 1798042335000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "O planeta em alerta: o que 2026 nos ensinou sobre as mudanças climáticas",
-      "summary": "De oceanos superaquecidos a eventos extremos, 2026 deixou sinais preocupantes sobre o futuro do clima e a intensificação do El Niño O post O planeta em alerta: o que…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/el-nino-1024x576.jpg",
-      "link": "https://olhardigital.com.br/2026/12/23/ciencia-e-espaco/o-planeta-em-alerta-o-que-2026-nos-ensinou-sobre-as-mudancas-climaticas/",
+      "title": "“Vamos ver”. Trump hesita sobre lei que restringe chips de IA para a China",
+      "summary": "Presidente teme efeitos das restrições sobre fabricantes de chips, comércio com Pequim e exportações agrícolas dos Estados Unidos O post “Vamos ver”. Trump hesita sobre…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/chips-de-ia-1024x576.jpg",
+      "link": "https://olhardigital.com.br/2026/12/23/pro/vamos-ver-trump-hesita-sobre-lei-que-restringe-chips-de-ia-para-a-china/",
       "source": "Olhar Digital",
-      "published": 1798009500000
+      "published": 1798041984000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Resumo do OD: Starship faz história; carro voador brasileiro decola e mais!",
-      "summary": "Olhar Digital transmitiu o retorno da Starship para um pouso preciso na base da SpaceX O post Resumo do OD: Starship faz história; carro voador brasileiro decola e mais!…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/23/pro/resumo-do-od-starship-faz-historia-carro-voador-brasileiro-decola-e-mais/",
+      "title": "Mouses gamer em promoção: confira uma seleção de opções para turbinar seu setup",
+      "summary": "Se você está pensando em renovar o periférico mais usado do seu setup, chegou a hora certa. Reunimos cinco ótimas opções de mouses gamer em promoção na Amazon, com…",
+      "image": "https://m.media-amazon.com/images/I/31s2RImkJnL._SL500_.jpg",
+      "link": "https://olhardigital.com.br/2026/12/23/reviews/mouses-gamer-em-promocao-confira-uma-selecao-de-opcoes-para-turbinar-seu-setup-2/",
       "source": "Olhar Digital",
-      "published": 1798009440000
+      "published": 1798041135000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Fala AI: como se proteger de ataques hackers feitos com inteligência artificial?",
-      "summary": "A escalada dos ataques cibernéticos a infraestruturas críticas acende um alerta para 2027. Confira a coluna Fala AI! O post Fala AI: como se proteger de ataques hackers…",
-      "image": "",
-      "link": "https://olhardigital.com.br/2026/12/22/colunistas/fala-ai-como-se-proteger-de-ataques-hackers-feitos-com-inteligencia-artificial/",
+      "title": "Upgrade na sua setup: os melhores monitores gamer em promoção na Amazon",
+      "summary": "Se você está pensando em melhorar a sua experiência nos games, esta é uma boa hora para agir. Reunimos cinco ofertas de monitores gamer disponíveis na Amazon, com telas…",
+      "image": "https://m.media-amazon.com/images/I/41hCiUoSTML._SL500_.jpg",
+      "link": "https://olhardigital.com.br/2026/12/23/reviews/upgrade-na-sua-setup-os-melhores-monitores-gamer-em-promocao-na-amazon/",
       "source": "Olhar Digital",
-      "published": 1797993830000
+      "published": 1798039935000
     },
     {
       "category": "tecnologia",
       "categoryLabel": "Tecnologia",
-      "title": "Clint Eastwood morre aos 96 anos; relembre a carreira do astro de Hollywood",
-      "summary": "Ator ficou conhecido por personagens durões em faroestes e filmes policiais, mas também construiu uma carreira de sucesso atrás das câmeras, com produções premiadas como…",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/clint_eastwood_2-1024x818.jpg",
-      "link": "https://olhardigital.com.br/2026/12/22/cinema-e-streaming/clint-eastwood-morre-aos-96-anos-relembre-a-carreira-do-astro-de-hollywood/",
+      "title": "Matemáticos cobram provas de descobertas da OpenAI e Anthropic",
+      "summary": "Matemáticos cobram que OpenAI e Anthropic levem provas do Prêmio Millennium a seminários, em vez de anunciá-las apenas no X O post Matemáticos cobram provas de…",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/04/openai-x-anthropic-1024x604.jpg",
+      "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/matematicos-cobram-provas-de-descobertas-da-openai-e-anthropic/",
       "source": "Olhar Digital",
-      "published": 1797991183000
+      "published": 1798039138000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Clint Eastwood desafiou rótulos com cinema clássico e moderno",
-      "summary": "Clint Eastwood , um dos últimos gigantes do cinema , viveu 96 anos, até este 22 de dezembro de 2026 . Terminou sua carreira dirigindo dois filmes imensos: \"Cry Macho\" ,…",
+      "title": "Sabrina Sato e Nicolas Prattes celebram nascimento de Rio, primeiro filho juntos",
+      "summary": "Sabrina Sato , 45, e Nicolas Prattes , 29, já podem comemorar a chegada de Rio. O primeiro filho do casal nasceu nesta quarta (23), segundo o g1, na maternidade Pro…",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/clint-eastwood-desafiou-rotulos-com-cinema-classico-e-moderno.shtml",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/sabrina-sato-e-nicolas-prattes-celebram-nascimento-de-rio-primeiro-filho-juntos.shtml",
       "source": "Folha de S.Paulo",
-      "published": 1798010100000
+      "published": 1798044840000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Benito Di Paula, Claudette Soares, Rick, Claudionor Germano, Noca da Portela, Alvin L e Guto Graça Mello estão entre as perdas da música brasileira em 2026",
-      "summary": "Imagens de artistas que morreram ao longo de 2026, enlutando a música brasileira Divulgação / Montagem g1 ♫ RETROSPECTIVA 2026 ♬ Foi com incredulidade que os seguidores…",
-      "image": "https://s2-g1.glbimg.com/KtrhADnLTWvQ31siuOiqeHn4Z4g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/z/Mg1fhzQKGDgrd8DbgqQw/obituarios2026.jpg",
-      "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/23/benito-di-paula-claudette-soares-rick-claudionor-germano-noca-da-portela-alvin-l-e-guto-graca-mello-estao-entre-as-perdas-da-musica-brasileira-em-2026.ghtml",
+      "title": "Investigação revela esquema de venda de armas legalizadas para abastecer facções criminosas no ES e no RJ",
+      "summary": "Polícia descobre esquema que entregava armas legalizadas para facções do ES e RJ Uma investigação de dois anos da Polícia Civil do Espírito Santo identificou um esquema…",
+      "image": "https://s2-g1.glbimg.com/t5Tgxydk1kmJWb7lQ9HO6dh-H2M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/u/VRFvRSTYq8GK9nOY9S3A/especial-armas-pericia-cam-01-24-11-2026-34-.mp4-snapshot-00.00.000.jpg",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/investigacao-revela-esquema-de-venda-de-armas-legalizadas-para-abastecer-faccoes-criminosas-no-es-e-no-rj.ghtml",
       "source": "g1",
-      "published": 1798009203000
+      "published": 1798044692000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Agência do Trabalho oferta 88 vagas em Petrolina e Salgueiro",
-      "summary": "Vagas de emprego no Sertão de Pernambuco A Agência de Trabalho de Pernambuco divulgou as 88 vagas de emprego disponibilizadas para o município de Petrolina e Salgueiro…",
-      "image": "https://s2-g1.glbimg.com/SXweUQh9NTS1e9VJx023w1Zfqgo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/r/Y5FlrbSceHP4RI1Vu8nw/carteira-4.jpg",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/23/agencia-do-trabalho-oferta-88-vagas-em-petrolina-e-salgueiro.ghtml",
+      "title": "Onda de calor: Inmet emite aviso de grande perigo para áreas de 12 estados e do DF; veja lista",
+      "summary": "O Instituto Nacional de Meteorologia (Inmet) emitiu nesta quarta-feira (23) um aviso de grande perigo, o nível mais alto da sua escala, para uma onda de calor que atinge…",
+      "image": "https://s2-g1.glbimg.com/jr7ZK_czbwWhBpgdNqpIXwK8ppw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/z/tOaWnQQYA9AAkFoFBlTQ/screenshot-2026-12-23-134954.png",
+      "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/23/onda-de-calor-inmet-emite-aviso-de-grande-perigo-para-areas-de-12-estados-e-do-df-veja-lista.ghtml",
       "source": "g1",
-      "published": 1798009201000
+      "published": 1798044690000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "VÍDEO: Mulher se desespera ao acordar e dar de cara com ladrão dentro do quarto em MG",
-      "summary": "Mulher entra em desespero ao acordar e dar de cara com ladrão dentro do quarto em MG Uma mulher levou um susto ao acordar e encontrar um ladrão dentro do próprio quarto,…",
-      "image": "https://s2-g1.glbimg.com/TxePuKa8uWpJBblkwXZh5sMGtaU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/p/dYsc3PT16yIdnATY1Lsg/design-sem-nome-1-.png",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/23/video-mulher-se-desespera-ao-acordar-e-dar-de-cara-com-ladrao-dentro-do-quarto-em-mg.ghtml",
+      "title": "Dosimetria: Moraes já recalculou pena de 280 condenados por atos golpistas",
+      "summary": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes assinou nesta quarta-feira (23) a redução das penas de mais 60 condenados pelos atos golpistas de 8 de…",
+      "image": "https://s2-g1.glbimg.com/ypVNwoDs_Fkl5P_9Z2g8JWlbYIY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/u/p/BwJl7YRSqXfwYMCXgVmQ/supremo-tribunal-federal250620213563.png",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/23/dosimetria-moraes-ja-recalculou-pena-de-280-condenados-por-atos-golpistas.ghtml",
       "source": "g1",
-      "published": 1798009201000
+      "published": 1798044642000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Samba, rock, festas e exposições: veja agenda da semana",
-      "summary": "Último fim de semana de 2026 terá programação cultural variada em Belo Horizonte; confira as atrações selecionadas pelo g1. Divulgação O último fim de semana de 2026…",
-      "image": "https://s2-g1.glbimg.com/zcvcxKnNx3kCW9_51d4Ac7mR4X0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/W/kBHG3oTEuZc4ApoTaUqw/baixar-montagem-em-jpg-1-.jpg",
-      "link": "https://g1.globo.com/guia/guia-bh/noticia/2026/12/23/samba-rock-festas-e-exposicoes-veja-agenda-da-semana.ghtml",
+      "title": "'Eu ouvia música em preto e branco': professor que não escutava sons agudos encontra na música profissão e forma de se comunicar",
+      "summary": "Professor que não escutava sons agudos encontra na música profissão A música que hoje faz parte do trabalho e da rotina do professor de piano Júnior Gongra nem sempre…",
+      "image": "https://s2-g1.glbimg.com/9qcKltrWerMjKsfJ8qnrEt5nv1A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/e/suMPqYR1ubY3lEPPyaig/vlcsnap-2026-12-23-13h36m31s312.png",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/23/eu-ouvia-musica-em-preto-e-branco-professor-que-nao-escutava-sons-agudos-encontra-na-musica-profissao-e-forma-de-se-comunicar.ghtml",
       "source": "g1",
-      "published": 1798009201000
+      "published": 1798044517000
     }
   ]
 }
