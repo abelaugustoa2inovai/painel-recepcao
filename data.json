@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-26T21:14:10.575Z",
+  "updatedAt": "2026-12-27T01:06:49.258Z",
   "count": 25,
   "items": [
+    {
+      "category": "local",
+      "categoryLabel": "Rio Preto e Região",
+      "title": "Família registra BO e polícia investiga morte de menina de 6 anos na noite de Natal no interior de SP",
+      "summary": "Aylla Santos Venâncio morreu na Unidade de Pronto Atendimento (UPA) de Olímpia (SP) Arquivo pessoal A Polícia Civil investiga a morte de uma menina de 6 anos registrada…",
+      "image": "https://s2-g1.glbimg.com/LtAsP9zRTUTPt8jnPnsRjulVFnk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/n/5Nc953Q6692HkaHPVM5A/g1-2026-12-26t190528.571.jpg",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/26/familia-registra-bo-e-policia-investiga-morte-de-menina-de-6-anos-na-noite-de-natal-no-interior-de-sp.ghtml",
+      "source": "g1 > g1 Rio Preto",
+      "published": 1798323551000
+    },
     {
       "category": "local",
       "categoryLabel": "Rio Preto e Região",
@@ -43,14 +53,24 @@
       "published": 1798302496000
     },
     {
-      "category": "local",
-      "categoryLabel": "Rio Preto e Região",
-      "title": "Homem morre afogado após pular de píer no Rio Tietê",
-      "summary": "Homem morre afogado após pular de píer no Rio Tietê Um homem de 58 anos morreu afogado na tarde de sexta-feira (25), no Rio Tietê, em Santo Antônio do Aracanguá, no…",
-      "image": "https://s2-g1.glbimg.com/zgfahwaFYDl8wjTGU38x_Rw9ldc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/i/QqmOBqSRmVvzVz2rFeAA/whatsapp-image-2026-12-25-at-17.43.30.jpeg",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/26/homem-morre-afogado-apos-pular-de-pier-no-rio-tiete.ghtml",
-      "source": "g1 > g1 Rio Preto",
-      "published": 1798293042000
+      "category": "mercado",
+      "categoryLabel": "Mercado",
+      "title": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz exército",
+      "summary": "Consequências dos ataques israelenses após uma escalada de tensões entre o Hezbollah e Israel em meio ao conflito entre os EUA e Israel com o Irã, Líbano, 2 de março de…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/03/2026-03-02T104754Z_910042531_RC29WJAJV35S_RTRMADP_3_IRAN-CRISIS-ISRAEL-LEBANON.jpg?fit=300%2C205&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/mundo/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
+      "source": "InfoMoney",
+      "published": 1798324136000
+    },
+    {
+      "category": "mercado",
+      "categoryLabel": "Mercado",
+      "title": "Rio Grande do Sul registra as maiores temperaturas do País por 2 dias consecutivos",
+      "summary": "Ilustração conceitual sobre a onda de calor que atinge o Brasil no Natal de 2026, contrastando as temperaturas elevadas com a instabilidade climática na região Sul. \"…",
+      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Brasil-em-brasa-no-Natal.jpg?fit=300%2C169&quality=70&strip=all",
+      "link": "https://www.infomoney.com.br/brasil/rio-grande-do-sul-registra-as-maiores-temperaturas-do-pais-por-2-dias-consecutivos/",
+      "source": "InfoMoney",
+      "published": 1798321796000
     },
     {
       "category": "mercado",
@@ -83,74 +103,54 @@
       "published": 1798314077000
     },
     {
-      "category": "mercado",
-      "categoryLabel": "Mercado",
-      "title": "Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores",
-      "summary": "Vista feita por drone mostra pescadores usando seus barcos como táxis aquáticos para transportar pessoas pelas ruas alagadas durante o fenômeno climático El Niño, em…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Enchente-no-Paraguai.jpg?fit=300%2C181&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/mundo/rio-paraguai-bate-recorde-historico-provoca-enchente-e-desaloja-moradores/",
-      "source": "InfoMoney",
-      "published": 1798313626000
-    },
-    {
-      "category": "mercado",
-      "categoryLabel": "Mercado",
-      "title": "Vizinho que ajudou resgatar vítimas de incêndio em SC teve 26% do corpo queimado",
-      "summary": "Cadeiras queimadas e destroços do lado de fora da casa de repouso onde pelo menos 14 pessoas morreram em um incêndio no dia de Natal, em Porto Belo, Santa Catarina…",
-      "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Incendio-em-Santa-Catarina.jpg?fit=300%2C200&quality=70&strip=all",
-      "link": "https://www.infomoney.com.br/brasil/vizinho-que-ajudou-resgatar-vitimas-de-incendio-em-sc-teve-26-do-corpo-queimado/",
-      "source": "InfoMoney",
-      "published": 1798312917000
+      "category": "esportes",
+      "categoryLabel": "Esportes",
+      "title": "Manchester United x Nottingham Forest pelo Inglês: veja onde assistir, horário e prováveis escalações",
+      "summary": "Manchester United x Nottingham Forest pelo Inglês: veja onde assistir, horário e prováveis escalações O post Manchester United x Nottingham Forest pelo Inglês: veja onde…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/10/AFP__20261021__D3ZJ9YY__v1__HighRes__FblEurC1ComoManUnited.webp",
+      "link": "https://www.gazetaesportiva.com/premier-league-2/manchester-united-x-nottingham-forest-onde-assistir-escalacoes/",
+      "source": "Gazeta Esportiva",
+      "published": 1798326042000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Veja fotos da partida entre Newcastle e Manchester City pelo Campeonato Inglês",
-      "summary": "Veja fotos da partida entre Newcastle e Manchester City pelo Campeonato Inglês O post Veja fotos da partida entre Newcastle e Manchester City pelo Campeonato Inglês…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261226__E3FE2BA__v1__HighRes__FblEngPrNewcastleManCity.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-newcastle-e-manchester-city-pelo-campeonato-ingles/",
+      "title": "Crystal Palace x Arsenal: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Inglês",
+      "summary": "Líder do Campeonato Inglês, o Arsenal visita o Crystal Palace neste domingo, pela 17ª rodada, em busca da terceira vitória consecutiva na competição. O post Crystal…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261220__E33M8JC__v1__HighRes__FblEngPrArsenalManUtd.webp",
+      "link": "https://www.gazetaesportiva.com/times/arsenal/crystal-palace-x-arsenal-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pelo-campeonato-ingles/",
       "source": "Gazeta Esportiva",
-      "published": 1798317426000
+      "published": 1798326003000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Keny Arroyo despista sobre saída do Cruzeiro: “Está tudo na mão do meu empresário”",
-      "summary": "Em entrevista à rádio equatoriana Cobertura FM, Keny Arroyo despistou sobre o interesse do Benfica e afirmou estar concentrado no Cruzeiro. O atacante tem contrato com a…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/55635536753_4bac5a46b1_o.webp",
-      "link": "https://www.gazetaesportiva.com/times/cruzeiro/kenyi-arroyo-interesse-benfica-cruzeiro/",
+      "title": "Coventry x Chelsea: veja prováveis escalações e onde assistir ao duelo pelo Inglês",
+      "summary": "Coventry e Chelsea se enfrentam neste domingo (27), às 11h (de Brasília), pela 17ª rodada do Campeonato Inglês, no Coventry Building Society Arena. A partida terá…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261221__E37F798__v1__HighRes__FblEngPrChelseaAstonVilla.webp",
+      "link": "https://www.gazetaesportiva.com/times/chelsea/coventry-x-chelsea-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo-pelo-ingles/",
       "source": "Gazeta Esportiva",
-      "published": 1798315218000
+      "published": 1798326003000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "Liverpool empata com Hull City e pode ver vantagem no G4 diminuir",
-      "summary": "O Liverpool empatou por 1 a 1 com o Hull City neste sábado, pela 17ª rodada do Campeonato Inglês. Mac Allister abriu o placar, mas John Egan garantiu a igualdade na…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261226__E3FD28H__v1__HighRes__FblEngPrHullLiverpool.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/liverpool-empata-hull-city-campeonato-ingles/",
+      "title": "Pochettino revela Natal “aborrecido” em meio à crise do Manchester United",
+      "summary": "Mauricio Pochettino revelou ter passado um Natal \"aborrecido\" enquanto trabalha para tirar o Manchester United da lanterna do Inglês. O post Pochettino revela Natal…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261220__E33M8J2__v1__HighRes__FblEngPrArsenalManUtd.webp",
+      "link": "https://www.gazetaesportiva.com/times/manchester-united/pochettino-natal-crise-manchester-united/",
       "source": "Gazeta Esportiva",
-      "published": 1798313111000
+      "published": 1798324854000
     },
     {
       "category": "esportes",
       "categoryLabel": "Esportes",
-      "title": "São Paulo renova contrato da atacante Kesia Sena; veja detalhes",
-      "summary": "O São Paulo renovou o contrato da atacante Kesia Sena, de 21 anos, até dezembro de 2029. Revelada pelo clube, a jogadora soma 26 partidas e quatro gols pela equipe…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/1240x999-1-1.webp",
-      "link": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-renova-contrato-da-atacante-kesia-sena-veja-detalhes/",
+      "title": "Manchester City vence Newcastle e retoma a vice-liderança do Inglês",
+      "summary": "O Manchester City venceu o Newcastle por 2 a 1, fora de casa, e retomou a vice-liderança do Campeonato Inglês. O post Manchester City vence Newcastle e retoma a…",
+      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261226__E3FE2CC__v1__HighRes__FblEngPrNewcastleManCity.webp",
+      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/manchester-city-newcastle-campeonato-ingles/",
       "source": "Gazeta Esportiva",
-      "published": 1798311611000
-    },
-    {
-      "category": "esportes",
-      "categoryLabel": "Esportes",
-      "title": "Veja fotos da partida entre Hull City e Liverpool pelo Campeonato Inglês",
-      "summary": "Veja fotos da partida entre Hull City e Liverpool pelo Campeonato Inglês O post Veja fotos da partida entre Hull City e Liverpool pelo Campeonato Inglês apareceu…",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261226__E3FB4N7__v2__HighRes__TopshotFblEngPrHullLiverpool.webp",
-      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-hull-city-e-liverpool-pelo-campeonato-ingles/",
-      "source": "Gazeta Esportiva",
-      "published": 1798309281000
+      "published": 1798322350000
     },
     {
       "category": "tecnologia",
@@ -205,52 +205,52 @@
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Enchente mantém 40 casas debaixo d'água em cidade de MS; vídeos mostram resgate de bezerros",
-      "summary": "Enchente mantém 40 casas debaixo d'água em cidade de MS Quarenta casas permanecem debaixo d'água neste sábado (26) em Deodápolis (MS) por causa da cheia do Rio Dourados.…",
-      "image": "https://s2-g1.glbimg.com/uhyCcbo6ih7jGnUVTLKjGCg_sLk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/H/l5O2J3QVCMbRdfIuFFpw/acidente-bela-vista-4-.png",
-      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/26/enchente-mantem-40-casas-debaixo-dagua-em-cidade-de-ms-videos-mostram-resgate-de-bezerros.ghtml",
-      "source": "g1",
-      "published": 1798318822000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "'Casados por 43 anos', relembra marido de professora morta arrastada em alagamento durante temporal no RS",
-      "summary": "Rosário do Sul (RS) registra alagamentos após 125mm de chuva; uma pessoa morreu Um casamento de 43 anos foi interrompido pela força das águas durante alagamentos que…",
-      "image": "https://s2-g1.glbimg.com/0k8XE3E3P3_HkYaPpf8xxVylEU8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/B/K1pdB5RpquCrfMLbN8yQ/g1.jpg",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/26/casados-por-43-anos-marido-professora-morta-temporal-rs.ghtml",
-      "source": "g1",
-      "published": 1798318813000
-    },
-    {
-      "category": "novidades",
-      "categoryLabel": "Novidades",
-      "title": "Governo leva CEP a 16,3 milhões de moradores de favelas",
-      "summary": "Mais de 16,3 milhões de moradores de favelas e comunidades urbanas brasileiras passaram a contar com um número de CEP, o que facilita o recebimento de correspondências e…",
+      "title": "Para responder ao medo, o Estado precisa cuidar de quem investiga",
+      "summary": "Crime e violência dominaram as preocupações dos brasileiros neste 2026. Em uma pesquisa da Ipsos, o tema foi citado por 46% dos entrevistados, à frente da corrupção…",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-leva-cep-a-163-milhoes-de-moradores-de-favelas.shtml",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/para-responder-ao-medo-o-estado-precisa-cuidar-de-quem-investiga.shtml",
       "source": "Folha de S.Paulo",
-      "published": 1798318800000
+      "published": 1798333200000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Qual rentabilidade você realmente precisa obter de seus investimentos?",
-      "summary": "Ao planejar uma viagem de automóvel, conhecer a distância e o horário em que precisamos chegar ao destino permite determinar a velocidade média necessária. Dirigir mais…",
+      "title": "A infância como estratégia de mercado do Google",
+      "summary": "Quanto custa dizer não ao Google numa escola pública brasileira que usa o Gmail para falar com as famílias, o Drive para guardar anos de trabalhos e o Google Sala de…",
       "image": "",
-      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/qual-rentabilidade-voce-realmente-precisa-obter-de-seus-investimentos.shtml",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/a-infancia-como-estrategia-de-mercado-do-google.shtml",
       "source": "Folha de S.Paulo",
-      "published": 1798318800000
+      "published": 1798333200000
     },
     {
       "category": "novidades",
       "categoryLabel": "Novidades",
-      "title": "Morador flagra desperdício de água em estação de tratamento durante crise no abastecimento em Itaí; VÍDEO",
-      "summary": "Morador flagra vazamento de água em estação de tratamento em Itaí Um morador de Itaí (SP) flagrou, na manhã deste sábado (26), um vazamento de água em uma estação de…",
-      "image": "https://s2-g1.glbimg.com/7EWivCaDYFceeO0pPsBIsC4UJ8w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/b/e0lKsXSR69M5jDNC5fJw/whatsapp-image-2026-12-26-at-16.47.38.jpeg",
-      "link": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/26/morador-flagra-desperdicio-de-agua-em-estacao-de-tratamento-durante-crise-no-abastecimento-em-itai-video.ghtml",
+      "title": "Em Minas Gerais, calor forte agrava os efeitos da falta d'água",
+      "summary": "Moradores de cidades mineiras passam a noite de Natal sem água Em cidades de Minas Gerais, o calor forte agravou os efeitos de outro problema enfrentado pela população:…",
+      "image": "https://s2-g1.glbimg.com/7AKPgMRhrUZiVLY3UfaQfdGh8BM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/C/ojV7AUShAnP21NBCIi1Q/globo-canal-4-20261226-2000-frame-109106.jpeg",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/em-minas-gerais-calor-forte-agrava-os-efeitos-da-falta-dagua.ghtml",
       "source": "g1",
-      "published": 1798318650000
+      "published": 1798333150000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Passa de 60 mil o número de clientes sem energia elétrica no Rio Grande do Sul",
+      "summary": "No RS, moradores têm mais uma noite de transtornos por causa das chuvas No Rio Grande do Sul, moradores passaram por mais uma noite de transtornos por causa das chuvas.…",
+      "image": "https://s2-g1.glbimg.com/wl0YOo8igL33oQegtAYJJHKMtn4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/Y/gWAHOmSmawIDH4PAFu7w/globo-canal-4-20261226-2000-frame-104885.jpeg",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/passa-de-60-mil-o-numero-de-clientes-sem-energia-eletrica-no-rio-grande-do-sul.ghtml",
+      "source": "g1",
+      "published": 1798332694000
+    },
+    {
+      "category": "novidades",
+      "categoryLabel": "Novidades",
+      "title": "Em MS, 45 municípios estão em situação de emergência por causa das enchentes",
+      "summary": "45 municípios do MS continuam em situação em emergência por causa das enchentes No Brasil, 45 municípios de Mato Grosso do Sul continuam em situação de emergência por…",
+      "image": "https://s2-g1.glbimg.com/Zsx4ToFmqhC7VpU42zmux8k7sV0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/G/cQak5VQCiUeRt78PFmBA/globo-canal-4-20261226-2000-frame-100981.jpeg",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/em-ms-45-municipios-estao-em-situacao-de-emergencia-por-causa-das-enchentes.ghtml",
+      "source": "g1",
+      "published": 1798332136000
     }
   ]
 }
